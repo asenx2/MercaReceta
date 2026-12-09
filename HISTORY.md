@@ -12,3 +12,4 @@
 - Pestaña "Monsieur" renombrada a "Robot"; quitados del código el código postal y la marca. Service worker `mr-21`.
 - Categorías de la lista comprimidas por defecto (abiertas al buscar); quitado el botón "Inicio" suelto de la ficha la pestaña sigue llamándose "Recetas". Service worker `mr-23`.
 - Workflow semanal `.github/workflows/precios.yml` (catálogo -> construir -> test -> commit de `web/data/datos.json`).
+- El workflow también publica `web/` en Netlify (CLI con secretos `NETLIFY_AUTH_TOKEN` y `NETLIFY_SITE_ID`), cada lunes, a mano y en cada push a `main`.

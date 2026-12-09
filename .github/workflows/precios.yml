@@ -1,8 +1,10 @@
-name: Actualizar precios
+name: Actualizar precios y publicar
 on:
   schedule:
     - cron: '0 5 * * 1' # lunes 05:00 UTC
   workflow_dispatch:
+  push:
+    branches: [main]
 permissions:
   contents: write
 jobs:
@@ -21,3 +23,8 @@ jobs:
           git add web/data/datos.json
           git commit -m "Actualizar precios"
           git push
+      - name: Publicar en Netlify
+        run: npx --yes netlify-cli deploy --prod --dir=web
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
