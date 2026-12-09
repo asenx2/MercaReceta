@@ -8,3 +8,4 @@
 - Nata para cocinar pasa a la nata fresca (10117, ~30 % grasa).
 - Revisión: kcal frente al libro, cantidades y disponibilidad de todos los productos en Mercadona (almacén 4568).
 - Service worker `mr-19`. El libro de origen (`data/monsieur-cuisine/`) queda fuera del repositorio (derechos de autor, 147 MB).
+- Ficha de receta: el enlace "← Recetas" pasa a "Volver" y se añade un botón "Inicio" debajo. Service worker `mr-20`.
