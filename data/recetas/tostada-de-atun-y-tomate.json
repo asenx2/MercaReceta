@@ -1,0 +1,39 @@
+{
+ "nombre": "Tostada de atún y tomate",
+ "categoria": "desayunos",
+ "emoji": "🐟",
+ "minutos": 10,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "pan",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "atun",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 5,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Tuesta el pan.",
+  "Ralla el tomate sobre el pan y añade unas gotas de aceite y sal.",
+  "Cubre con el atún escurrido."
+ ]
+}

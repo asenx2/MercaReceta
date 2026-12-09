@@ -1,0 +1,40 @@
+{
+ "nombre": "Crema de calabacín con patata",
+ "categoria": "cremas",
+ "emoji": "🥣",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "calabacin",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "patata",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 4,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Pela la patata y córtala en dados. Trocea el calabacín (con piel) y la cebolla.",
+  "Sofríe la cebolla en el aceite 5 minutos y añade la patata y el calabacín.",
+  "Cubre con agua justo por encima de las verduras, sala y cuece 20 minutos.",
+  "Tritura hasta que quede fina; si queda muy espesa, añade un chorrito de agua caliente."
+ ]
+}

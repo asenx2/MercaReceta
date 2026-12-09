@@ -1,0 +1,45 @@
+{
+ "nombre": "Alcachofas salteadas con jamón y huevo",
+ "categoria": "huevos",
+ "emoji": "🥬",
+ "minutos": 20,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "alcachofa",
+   "q": 240,
+   "u": "g"
+  },
+  {
+   "i": "jamon-serrano",
+   "q": 40,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "huevo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Escurre las alcachofas y córtalas por la mitad.",
+  "Dora el ajo laminado en el aceite, añade el jamón en tiras y las alcachofas.",
+  "Saltea 5 minutos.",
+  "Haz dos huecos, casca un huevo en cada uno, tapa y cocina 3 minutos."
+ ]
+}

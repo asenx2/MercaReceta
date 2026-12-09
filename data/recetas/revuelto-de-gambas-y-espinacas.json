@@ -1,0 +1,45 @@
+{
+ "nombre": "Revuelto de gambas y espinacas",
+ "categoria": "pescado",
+ "emoji": "🦐",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "gamba-cocida",
+   "q": 150,
+   "u": "g"
+  },
+  {
+   "i": "huevo",
+   "q": 4,
+   "u": "ud"
+  },
+  {
+   "i": "espinacas",
+   "q": 100,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Saltea el ajo laminado en el aceite 1 minuto.",
+  "Añade las espinacas hasta que se reduzcan y las gambas 1 minuto.",
+  "Bate los huevos con la sal y viértelos.",
+  "Remueve a fuego suave hasta que cuajen."
+ ]
+}

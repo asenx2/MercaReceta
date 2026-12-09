@@ -1,0 +1,45 @@
+{
+ "nombre": "Salmón al horno con patatas y limón",
+ "categoria": "pescado",
+ "emoji": "🐟",
+ "minutos": 40,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "salmon",
+   "q": 250,
+   "u": "g"
+  },
+  {
+   "i": "patata",
+   "q": 500,
+   "u": "g"
+  },
+  {
+   "i": "limon",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 4,
+   "u": "g"
+  },
+  {
+   "i": "pimienta-negra",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Precalienta el horno a 200 °C. Si el salmón está congelado, descongélalo antes en la nevera.",
+  "Corta las patatas en rodajas finas, mézclalas con la mitad del aceite y la mitad de la sal y hornéalas 20 minutos.",
+  "Coloca el salmón sobre las patatas, con sal, pimienta, el resto del aceite y rodajas de limón.",
+  "Hornea 12-15 minutos más, hasta que el salmón esté opaco y se separe en lascas."
+ ]
+}

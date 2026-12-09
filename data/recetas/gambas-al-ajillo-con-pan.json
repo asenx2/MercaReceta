@@ -1,0 +1,44 @@
+{
+ "nombre": "Gambas al ajillo con pan",
+ "categoria": "pescado",
+ "emoji": "🦐",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "gamba-cocida",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 4,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 40,
+   "u": "ml"
+  },
+  {
+   "i": "pimenton",
+   "q": 1,
+   "u": "g"
+  },
+  {
+   "i": "pan",
+   "q": 80,
+   "u": "g"
+  },
+  {
+   "i": "sal",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Lamina los ajos y caliéntalos lentamente en el aceite sin que se quemen.",
+  "Añade las gambas y el pimentón y saltea 1-2 minutos.",
+  "Sirve enseguida con el pan para mojar."
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "nombre": "Hamburguesas de lentejas",
+ "categoria": "legumbres",
+ "emoji": "🍔",
+ "minutos": 25,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "lenteja-cocida",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "huevo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pan-rallado",
+   "q": 30,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Escurre las lentejas y tritúralas a medias con la cebolla picada.",
+  "Mezcla con el huevo, el pan rallado y la sal.",
+  "Forma 4 hamburguesas y dóralas en el aceite 3-4 minutos por lado."
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "nombre": "Tostadas de aguacate y huevo",
+ "categoria": "desayunos",
+ "emoji": "🥑",
+ "minutos": 10,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "pan",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "aguacate",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "huevo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "limon",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 10,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  },
+  {
+   "i": "pimienta-negra",
+   "q": 0.5,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Tuesta el pan.",
+  "Machaca el aguacate con el zumo de limón y la sal.",
+  "Fríe los huevos en el aceite.",
+  "Unta el pan con el aguacate, pon el huevo encima y termina con pimienta."
+ ]
+}

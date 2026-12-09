@@ -1,0 +1,45 @@
+{
+ "nombre": "Ensalada de pimientos asados con atún y huevo",
+ "categoria": "verduras",
+ "emoji": "🫑",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "piquillo",
+   "q": 275,
+   "u": "g"
+  },
+  {
+   "i": "atun",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "huevo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece los huevos 10 minutos y pélalos.",
+  "Corta los piquillos en tiras y la cebolla en pluma fina.",
+  "Mezcla con el atún escurrido y los huevos en cuartos.",
+  "Aliña con aceite y sal."
+ ]
+}

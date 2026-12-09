@@ -1,0 +1,45 @@
+{
+ "nombre": "Guisantes salteados con jamón y huevo",
+ "categoria": "huevos",
+ "emoji": "🫛",
+ "minutos": 20,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "guisante",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "jamon-cocido",
+   "q": 100,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "huevo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Escurre los guisantes. Pica la cebolla y corta el jamón en tiras.",
+  "Pocha la cebolla en el aceite 6 minutos.",
+  "Añade los guisantes y el jamón y saltea 5 minutos.",
+  "Haz dos huecos, casca un huevo en cada uno, tapa y cocina 3-4 minutos hasta cuajar."
+ ]
+}

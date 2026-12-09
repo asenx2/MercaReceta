@@ -1,0 +1,55 @@
+{
+ "nombre": "Alubias estofadas con verduras",
+ "categoria": "legumbres",
+ "emoji": "🫘",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "alubia-cocida",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "zanahoria",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pimiento-verde",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "pimenton",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Pica la cebolla, el pimiento y el ajo, y corta la zanahoria en rodajas finas.",
+  "Sofríe todo en el aceite 10 minutos a fuego medio.",
+  "Añade el pimentón, remueve y agrega las alubias escurridas con un vaso de agua.",
+  "Cuece 10 minutos a fuego suave, rectifica de sal y sirve."
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "nombre": "Gazpacho andaluz",
+ "categoria": "cremas",
+ "emoji": "🍅",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "tomate-ensalada",
+   "q": 600,
+   "u": "g"
+  },
+  {
+   "i": "pepino",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pimiento-verde",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pan",
+   "q": 40,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 40,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Trocea todas las verduras y remoja el pan en un poco de agua.",
+  "Tritúralo todo junto con la sal.",
+  "Añade el aceite poco a poco con la batidora en marcha.",
+  "Cuela si quieres una textura más fina y enfría en la nevera."
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "nombre": "Sopa de pollo con arroz",
+ "categoria": "cremas",
+ "emoji": "🍲",
+ "minutos": 35,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "pechuga-pollo",
+   "q": 150,
+   "u": "g"
+  },
+  {
+   "i": "arroz-largo",
+   "q": 60,
+   "u": "g"
+  },
+  {
+   "i": "zanahoria",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 10,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 4,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Dora el pollo en dados en el aceite junto con la cebolla y la zanahoria picadas.",
+  "Cubre con 1 litro de agua, sala y cuece 15 minutos.",
+  "Añade el arroz y cuece 15 minutos más."
+ ]
+}

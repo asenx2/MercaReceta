@@ -1,0 +1,29 @@
+{
+ "nombre": "Tostada de pavo y queso",
+ "categoria": "desayunos",
+ "emoji": "🧀",
+ "minutos": 8,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "pan",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "pavo-lonchas",
+   "q": 80,
+   "u": "g"
+  },
+  {
+   "i": "queso-lonchas",
+   "q": 40,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Tuesta el pan.",
+  "Coloca el pavo y el queso encima.",
+  "Calienta 1 minuto en la sandwichera o en una sartén tapada para que el queso se funda."
+ ]
+}

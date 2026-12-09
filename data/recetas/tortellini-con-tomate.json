@@ -1,0 +1,29 @@
+{
+ "nombre": "Tortellini con salsa de tomate",
+ "categoria": "pasta-arroz",
+ "emoji": "🍝",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "tortellini",
+   "q": 250,
+   "u": "g"
+  },
+  {
+   "i": "tomate-frito",
+   "q": 150,
+   "u": "g"
+  },
+  {
+   "i": "queso-rallado",
+   "q": 20,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece los tortellini según el paquete (3-4 minutos).",
+  "Calienta el tomate frito.",
+  "Mezcla y sirve con el queso rallado."
+ ]
+}

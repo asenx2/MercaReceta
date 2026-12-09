@@ -1,0 +1,50 @@
+{
+ "nombre": "Chuletas de pavo al horno con verduras",
+ "categoria": "carnes",
+ "emoji": "🦃",
+ "minutos": 50,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "chuleta-pavo",
+   "q": 500,
+   "u": "g"
+  },
+  {
+   "i": "calabacin",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pimiento-rojo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 25,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "oregano",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Precalienta el horno a 200 °C.",
+  "Corta las verduras en trozos grandes y colócalas en una fuente con la mitad del aceite y sal.",
+  "Pon encima el pavo con el resto del aceite, la sal y el orégano.",
+  "Hornea 35-40 minutos, hasta que el pavo esté bien hecho y las verduras tiernas."
+ ]
+}

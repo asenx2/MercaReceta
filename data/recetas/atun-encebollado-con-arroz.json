@@ -1,0 +1,45 @@
+{
+ "nombre": "Atún encebollado con arroz",
+ "categoria": "pescado",
+ "emoji": "🍚",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "atun",
+   "q": 150,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-frito",
+   "q": 100,
+   "u": "g"
+  },
+  {
+   "i": "arroz-largo",
+   "q": 140,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece el arroz en agua con sal y escúrrelo.",
+  "Corta la cebolla en tiras y pochala en el aceite 15 minutos.",
+  "Añade el tomate frito y el atún escurrido y calienta 3 minutos.",
+  "Sirve sobre el arroz."
+ ]
+}

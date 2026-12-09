@@ -1,0 +1,50 @@
+{
+ "nombre": "Ensalada de gambas y aguacate",
+ "categoria": "pescado",
+ "emoji": "🥑",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "gamba-cocida",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "aguacate",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "lechuga-iceberg",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "limon",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Trocea la lechuga y el tomate y ponlos en una fuente.",
+  "Pela el aguacate, córtalo en dados y rocíalo con limón para que no se oscurezca.",
+  "Añade las gambas.",
+  "Aliña con el aceite, el resto del limón y la sal."
+ ]
+}

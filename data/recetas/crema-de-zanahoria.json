@@ -1,0 +1,45 @@
+{
+ "nombre": "Crema de zanahoria con comino",
+ "categoria": "cremas",
+ "emoji": "🥕",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "zanahoria",
+   "q": 500,
+   "u": "g"
+  },
+  {
+   "i": "patata",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 4,
+   "u": "g"
+  },
+  {
+   "i": "comino",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Pela y trocea las zanahorias y la patata. Pica la cebolla.",
+  "Sofríe la cebolla en el aceite, añade el resto y el comino y rehoga 2 minutos.",
+  "Cubre con agua, sala y cuece 20 minutos, hasta que las zanahorias estén muy tiernas.",
+  "Tritura hasta obtener una crema suave."
+ ]
+}

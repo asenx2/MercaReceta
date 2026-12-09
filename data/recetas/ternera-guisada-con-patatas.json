@@ -1,0 +1,60 @@
+{
+ "nombre": "Ternera guisada con patatas",
+ "categoria": "carnes",
+ "emoji": "🥩",
+ "minutos": 100,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "ternera-tacos",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "patata",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "zanahoria",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-triturado",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "pimenton",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 4,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Sala la carne y dórala en el aceite en una olla. Retírala.",
+  "Sofríe la cebolla, el ajo y la zanahoria picados 8 minutos y añade el pimentón y el tomate.",
+  "Vuelve a poner la carne, cubre con agua y cuece tapado a fuego suave 60 minutos.",
+  "Añade las patatas en trozos y cuece 25 minutos más, hasta que todo esté tierno."
+ ]
+}

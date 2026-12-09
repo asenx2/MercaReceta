@@ -1,0 +1,40 @@
+{
+ "nombre": "Fingers de merluza al horno con ensalada",
+ "categoria": "pescado",
+ "emoji": "🐟",
+ "minutos": 25,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "fingers-merluza",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "lechuga-iceberg",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Precalienta el horno a 200 °C.",
+  "Hornea los fingers 15-18 minutos, dándoles la vuelta una vez.",
+  "Trocea la lechuga y el tomate y aliña con el aceite y la sal.",
+  "Sirve los fingers con la ensalada."
+ ]
+}

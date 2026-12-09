@@ -1,0 +1,39 @@
+{
+ "nombre": "Acelgas salteadas con huevo",
+ "categoria": "huevos",
+ "emoji": "🥬",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "acelga",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "huevo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Dora el ajo laminado en el aceite.",
+  "Añade las acelgas y saltea 6 minutos con la sal.",
+  "Haz dos huecos, casca los huevos, tapa y cocina 3 minutos."
+ ]
+}

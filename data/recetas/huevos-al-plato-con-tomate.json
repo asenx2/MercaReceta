@@ -1,0 +1,29 @@
+{
+ "nombre": "Huevos al plato con tomate y pan",
+ "categoria": "desayunos",
+ "emoji": "🍳",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "huevo",
+   "q": 4,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-frito",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "pan",
+   "q": 80,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Calienta el tomate en una sartén pequeña o cazuela de barro.",
+  "Casca los huevos sobre el tomate, tapa y cocina 4-5 minutos a fuego suave.",
+  "Sirve con el pan."
+ ]
+}

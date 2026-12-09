@@ -1,0 +1,45 @@
+{
+ "nombre": "Ensalada de patata con boquerones y huevo",
+ "categoria": "pescado",
+ "emoji": "🥔",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "patata",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "boquerones",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "huevo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece las patatas con piel 20 minutos, pélalas y córtalas en rodajas. Cuece los huevos 10 minutos.",
+  "Pica la cebolla muy fina.",
+  "Monta la ensalada con la patata, la cebolla, los huevos y los boquerones.",
+  "Aliña con el aceite y la sal."
+ ]
+}

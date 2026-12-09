@@ -1,0 +1,45 @@
+{
+ "nombre": "Solomillos de pollo con champiñones",
+ "categoria": "carnes",
+ "emoji": "🍄",
+ "minutos": 25,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "solomillo-pollo",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "champinon",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Corta los solomillos en trozos y sálalos.",
+  "Dóralos en el aceite y resérvalos.",
+  "Sofríe la cebolla y el ajo, añade los champiñones laminados y cocina hasta que se doren.",
+  "Vuelve a poner el pollo, tapa y cocina 5 minutos."
+ ]
+}

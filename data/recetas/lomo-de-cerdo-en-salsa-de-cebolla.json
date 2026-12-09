@@ -1,0 +1,45 @@
+{
+ "nombre": "Lomo de cerdo en salsa de cebolla",
+ "categoria": "carnes",
+ "emoji": "🥘",
+ "minutos": 35,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "lomo-cerdo",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "pimienta-negra",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Sala y pimienta los filetes y dóralos en el aceite 2 minutos por lado. Retíralos.",
+  "Pocha las cebollas en tiras con el ajo 15 minutos hasta que estén blandas y doradas.",
+  "Añade un chorro de agua y los filetes y cocina 5 minutos.",
+  "Sirve con la salsa por encima."
+ ]
+}

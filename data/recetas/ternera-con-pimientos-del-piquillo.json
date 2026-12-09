@@ -1,0 +1,40 @@
+{
+ "nombre": "Ternera a la plancha con pimientos del piquillo",
+ "categoria": "carnes",
+ "emoji": "🥩",
+ "minutos": 20,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "ternera-filete",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "piquillo",
+   "q": 275,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Saca la carne de la nevera 15 minutos antes y sécala. Sálala.",
+  "Dórala en una plancha muy caliente 2 minutos por lado.",
+  "Dora el ajo laminado en el aceite, añade los piquillos escurridos y calienta 3 minutos.",
+  "Sirve la carne con los pimientos."
+ ]
+}

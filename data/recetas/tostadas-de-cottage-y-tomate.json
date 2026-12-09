@@ -1,0 +1,39 @@
+{
+ "nombre": "Tostadas de queso cottage y tomate",
+ "categoria": "desayunos",
+ "emoji": "🍞",
+ "minutos": 10,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "pan",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "queso-cottage",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 5,
+   "u": "ml"
+  },
+  {
+   "i": "pimienta-negra",
+   "q": 0.5,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Tuesta el pan.",
+  "Unta el queso cottage sobre las tostadas.",
+  "Pon rodajas de tomate, unas gotas de aceite y pimienta."
+ ]
+}

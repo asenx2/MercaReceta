@@ -1,0 +1,60 @@
+{
+ "nombre": "Albóndigas en salsa de tomate con arroz",
+ "categoria": "carnes",
+ "emoji": "🧆",
+ "minutos": 40,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "carne-picada",
+   "q": 280,
+   "u": "g"
+  },
+  {
+   "i": "huevo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pan-rallado",
+   "q": 40,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-frito",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "arroz-largo",
+   "q": 100,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "pimienta-negra",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Mezcla la carne con el huevo, el pan rallado, el ajo muy picado, sal y pimienta. Forma bolas pequeñas.",
+  "Dóralas en el aceite 5 minutos, dándoles la vuelta.",
+  "Añade el tomate frito con medio vaso de agua y cuece tapado 15 minutos.",
+  "Mientras, cuece el arroz en agua con sal y sírvelo con las albóndigas."
+ ]
+}

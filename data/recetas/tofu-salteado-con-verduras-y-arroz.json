@@ -1,0 +1,55 @@
+{
+ "nombre": "Tofu salteado con verduras y arroz",
+ "categoria": "pasta-arroz",
+ "emoji": "🍚",
+ "minutos": 25,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "tofu",
+   "q": 250,
+   "u": "g"
+  },
+  {
+   "i": "brocoli",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "zanahoria",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "arroz-largo",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "limon",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece el arroz en agua con sal y escúrrelo.",
+  "Corta el tofu en dados y dóralo en el aceite hasta que esté crujiente. Reserva.",
+  "En la misma sartén saltea el ajo, la zanahoria en bastones y el brócoli en ramilletes 8 minutos.",
+  "Añade el tofu, el zumo de limón y la sal. Sirve sobre el arroz."
+ ]
+}

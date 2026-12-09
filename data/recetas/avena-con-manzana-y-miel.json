@@ -1,0 +1,34 @@
+{
+ "nombre": "Avena con manzana y miel",
+ "categoria": "desayunos",
+ "emoji": "🍎",
+ "minutos": 10,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "avena",
+   "q": 80,
+   "u": "g"
+  },
+  {
+   "i": "leche-semi",
+   "q": 300,
+   "u": "ml"
+  },
+  {
+   "i": "manzana",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "miel",
+   "q": 20,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Calienta la leche con la avena 5 minutos removiendo.",
+  "Pela y corta la manzana en dados y cuécela 2 minutos con la avena.",
+  "Sirve con la miel por encima."
+ ]
+}

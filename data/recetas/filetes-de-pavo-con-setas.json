@@ -1,0 +1,39 @@
+{
+ "nombre": "Filetes de pavo con setas al ajillo",
+ "categoria": "carnes",
+ "emoji": "🍄",
+ "minutos": 20,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "pavo-filete",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "setas",
+   "q": 250,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Sala los filetes y dóralos en una sartén con la mitad del aceite 3 minutos por lado. Retíralos.",
+  "Saltea el ajo laminado y las setas con el resto del aceite hasta que se doren.",
+  "Sirve el pavo con las setas por encima."
+ ]
+}

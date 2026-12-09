@@ -1,0 +1,39 @@
+{
+ "nombre": "Lombarda salteada con manzana",
+ "categoria": "verduras",
+ "emoji": "🍎",
+ "minutos": 25,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "lombarda",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "manzana",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Corta la lombarda en tiras finas y la manzana en dados.",
+  "Saltea el ajo en el aceite, añade la lombarda y cocina 10 minutos.",
+  "Incorpora la manzana y la sal y cocina 8 minutos más."
+ ]
+}

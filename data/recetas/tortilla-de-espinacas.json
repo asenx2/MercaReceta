@@ -1,0 +1,39 @@
+{
+ "nombre": "Tortilla de espinacas",
+ "categoria": "huevos",
+ "emoji": "🍳",
+ "minutos": 20,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "huevo",
+   "q": 4,
+   "u": "ud"
+  },
+  {
+   "i": "espinacas",
+   "q": 150,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Pica la cebolla y pochala en el aceite; añade las espinacas hasta que se reduzcan.",
+  "Mezcla con los huevos batidos y la sal.",
+  "Cuaja la tortilla 3 minutos por lado."
+ ]
+}

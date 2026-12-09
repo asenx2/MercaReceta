@@ -1,0 +1,50 @@
+{
+ "nombre": "Pollo troceado al horno con verduras",
+ "categoria": "carnes",
+ "emoji": "🍗",
+ "minutos": 70,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "pollo-troceado",
+   "q": 700,
+   "u": "g"
+  },
+  {
+   "i": "patata",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "pimiento-rojo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pimenton",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 4,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Precalienta el horno a 200 °C. Corta las patatas, el pimiento y la cebolla en trozos grandes y ponlos en una fuente.",
+  "Unta el pollo con el aceite, la sal y el pimentón y colócalo encima.",
+  "Hornea 50-55 minutos dando la vuelta al pollo a la mitad.",
+  "Comprueba que esté bien hecho y sirve."
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "nombre": "Ensalada de caballa con tomate y huevo",
+ "categoria": "pescado",
+ "emoji": "🐟",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "caballa-aceite",
+   "q": 170,
+   "u": "g"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "pepino",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "huevo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece el huevo 10 minutos y pícalo.",
+  "Corta el tomate y el pepino en dados y la cebolla en tiras finas.",
+  "Escurre la caballa y desmenúzala en lascas grandes.",
+  "Mezcla las verduras con el aceite y la sal, y coloca encima la caballa y el huevo."
+ ]
+}

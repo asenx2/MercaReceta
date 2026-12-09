@@ -1,0 +1,40 @@
+{
+ "nombre": "Tostada de tomate y jamón serrano",
+ "categoria": "desayunos",
+ "emoji": "🍅",
+ "minutos": 10,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "pan",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "jamon-serrano",
+   "q": 60,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 10,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Tuesta el pan.",
+  "Ralla el tomate o machácalo con un tenedor y mézclalo con la sal.",
+  "Reparte el tomate sobre el pan, añade un chorrito de aceite.",
+  "Coloca el jamón por encima."
+ ]
+}

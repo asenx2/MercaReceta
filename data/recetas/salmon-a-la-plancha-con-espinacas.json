@@ -1,0 +1,45 @@
+{
+ "nombre": "Salmón a la plancha con espinacas",
+ "categoria": "pescado",
+ "emoji": "🐟",
+ "minutos": 20,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "salmon",
+   "q": 250,
+   "u": "g"
+  },
+  {
+   "i": "espinacas",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "limon",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Descongela el salmón si hace falta y sécalo.",
+  "Cocínalo en una plancha con la mitad del aceite 3-4 minutos por lado.",
+  "Saltea el ajo laminado con el resto del aceite, añade las espinacas y la sal hasta que se reduzcan.",
+  "Sirve el salmón sobre las espinacas con unas gotas de limón."
+ ]
+}

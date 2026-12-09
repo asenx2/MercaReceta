@@ -1,0 +1,55 @@
+{
+ "nombre": "Curry de garbanzos con arroz",
+ "categoria": "legumbres",
+ "emoji": "🍛",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "garbanzo-cocido",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "tomate-triturado",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "curry",
+   "q": 4,
+   "u": "g"
+  },
+  {
+   "i": "arroz-largo",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece el arroz en agua con sal y escúrrelo.",
+  "Sofríe la cebolla y el ajo picados en el aceite 8 minutos.",
+  "Añade el curry, remueve 30 segundos y agrega el tomate.",
+  "Incorpora los garbanzos escurridos y cocina 10 minutos. Sirve con el arroz."
+ ]
+}

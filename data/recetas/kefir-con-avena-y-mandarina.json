@@ -1,0 +1,29 @@
+{
+ "nombre": "Kéfir con avena y mandarina",
+ "categoria": "desayunos",
+ "emoji": "🍊",
+ "minutos": 5,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "kefir",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "avena",
+   "q": 40,
+   "u": "g"
+  },
+  {
+   "i": "mandarina",
+   "q": 2,
+   "u": "ud"
+  }
+ ],
+ "pasos": [
+  "Pela y separa los gajos de la mandarina.",
+  "Sirve el kéfir en dos vasos o boles.",
+  "Añade la avena y la mandarina."
+ ]
+}

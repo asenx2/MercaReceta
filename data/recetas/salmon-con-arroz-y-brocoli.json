@@ -1,0 +1,39 @@
+{
+ "nombre": "Salmón con arroz y brócoli",
+ "categoria": "pescado",
+ "emoji": "🐟",
+ "minutos": 25,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "salmon",
+   "q": 250,
+   "u": "g"
+  },
+  {
+   "i": "arroz-largo",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "brocoli",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece el arroz y, en el mismo agua los últimos 5 minutos, el brócoli en ramilletes. Escurre.",
+  "Dora el salmón con sal en el aceite 3-4 minutos por lado.",
+  "Sirve el salmón con el arroz y el brócoli."
+ ]
+}

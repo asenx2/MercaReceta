@@ -1,0 +1,45 @@
+{
+ "nombre": "Tortilla de atún con ensalada",
+ "categoria": "pescado",
+ "emoji": "🍳",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "huevo",
+   "q": 4,
+   "u": "ud"
+  },
+  {
+   "i": "atun",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "lechuga-iceberg",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 25,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Bate los huevos con la sal y mezcla con el atún escurrido y desmenuzado.",
+  "Cuaja la mezcla en una sartén con un poco de aceite, a fuego medio, dándole la vuelta a mitad de cocción.",
+  "Trocea la lechuga y el tomate y aliña con el resto del aceite.",
+  "Sirve la tortilla con la ensalada."
+ ]
+}

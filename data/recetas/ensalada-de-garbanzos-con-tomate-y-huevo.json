@@ -1,0 +1,45 @@
+{
+ "nombre": "Ensalada de garbanzos con tomate y huevo",
+ "categoria": "legumbres",
+ "emoji": "🥗",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "garbanzo-cocido",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "huevo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 25,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece los huevos 10 minutos.",
+  "Escurre los garbanzos y corta el tomate y la cebolla.",
+  "Mezcla todo y aliña con el aceite y la sal.",
+  "Añade los huevos partidos."
+ ]
+}

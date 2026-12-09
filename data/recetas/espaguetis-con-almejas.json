@@ -1,0 +1,40 @@
+{
+ "nombre": "Espaguetis con almejas",
+ "categoria": "pasta-arroz",
+ "emoji": "🍝",
+ "minutos": 20,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "espagueti",
+   "q": 160,
+   "u": "g"
+  },
+  {
+   "i": "almejas",
+   "q": 180,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 3,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 30,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece los espaguetis en agua con sal y reserva un poco del agua.",
+  "Dora el ajo laminado en el aceite.",
+  "Añade las almejas con su jugo y calienta 2 minutos.",
+  "Mezcla con los espaguetis y un poco del agua de cocción."
+ ]
+}

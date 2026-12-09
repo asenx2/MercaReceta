@@ -1,0 +1,40 @@
+{
+ "nombre": "Crema de remolacha y patata",
+ "categoria": "cremas",
+ "emoji": "🟣",
+ "minutos": 25,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "remolacha",
+   "q": 450,
+   "u": "g"
+  },
+  {
+   "i": "patata",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Corta la remolacha cocida, la patata pelada y la cebolla en trozos.",
+  "Sofríe la cebolla en el aceite, añade la patata y cubre con agua. Cuece 15 minutos.",
+  "Agrega la remolacha y la sal y cuece 5 minutos más.",
+  "Tritura hasta obtener una crema suave."
+ ]
+}

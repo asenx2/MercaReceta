@@ -1,0 +1,39 @@
+{
+ "nombre": "Espárragos verdes con huevo",
+ "categoria": "huevos",
+ "emoji": "🥚",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "esparrago-verde",
+   "q": 250,
+   "u": "g"
+  },
+  {
+   "i": "huevo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Corta la parte dura de los espárragos.",
+  "Saltéalos con el ajo laminado en el aceite 6 minutos.",
+  "Haz dos huecos, casca los huevos, sala, tapa y cocina 3 minutos."
+ ]
+}

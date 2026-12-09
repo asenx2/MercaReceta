@@ -1,0 +1,40 @@
+{
+ "nombre": "Espaguetis con gambas y ajo",
+ "categoria": "pasta-arroz",
+ "emoji": "🍝",
+ "minutos": 20,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "espagueti",
+   "q": 160,
+   "u": "g"
+  },
+  {
+   "i": "gamba-cocida",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 4,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 30,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 4,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece los espaguetis en agua con sal y reserva un cazo de agua de cocción.",
+  "Dora el ajo laminado en el aceite sin que se queme.",
+  "Añade las gambas 1 minuto y los espaguetis escurridos.",
+  "Mezcla con un poco del agua de cocción hasta que quede jugoso."
+ ]
+}

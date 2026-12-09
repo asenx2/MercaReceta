@@ -1,0 +1,28 @@
+{
+ "nombre": "Batido de cacao y plátano",
+ "categoria": "desayunos",
+ "emoji": "🥤",
+ "minutos": 5,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "leche-semi",
+   "q": 400,
+   "u": "ml"
+  },
+  {
+   "i": "platano",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cacao",
+   "q": 15,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Tritura la leche fría con el plátano y el cacao.",
+  "Sirve enseguida."
+ ]
+}

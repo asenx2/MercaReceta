@@ -1,0 +1,50 @@
+{
+ "nombre": "Contramuslos de pollo al horno con patatas",
+ "categoria": "carnes",
+ "emoji": "🍗",
+ "minutos": 60,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "contramuslo-pollo",
+   "q": 600,
+   "u": "g"
+  },
+  {
+   "i": "patata",
+   "q": 500,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 3,
+   "u": "ud"
+  },
+  {
+   "i": "pimenton",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 30,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 4,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Precalienta el horno a 200 °C. Corta las patatas en gajos y la cebolla en tiras.",
+  "Mezcla en una fuente las patatas, la cebolla, los ajos sin pelar, la mitad del aceite y la mitad de la sal.",
+  "Unta el pollo con el resto del aceite, la sal y el pimentón y colócalo encima.",
+  "Hornea 45 minutos dando la vuelta al pollo a mitad de tiempo, hasta que esté dorado."
+ ]
+}

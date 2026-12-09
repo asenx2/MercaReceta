@@ -1,0 +1,50 @@
+{
+ "nombre": "Arroz basmati con pollo al curry",
+ "categoria": "pasta-arroz",
+ "emoji": "🍛",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "arroz-basmati",
+   "q": 140,
+   "u": "g"
+  },
+  {
+   "i": "pechuga-pollo",
+   "q": 250,
+   "u": "g"
+  },
+  {
+   "i": "curry",
+   "q": 4,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-triturado",
+   "q": 100,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece el arroz basmati en agua con sal y escúrrelo.",
+  "Dora el pollo en dados con la cebolla picada en el aceite.",
+  "Añade el curry y el tomate y cocina 10 minutos.",
+  "Sirve sobre el arroz."
+ ]
+}

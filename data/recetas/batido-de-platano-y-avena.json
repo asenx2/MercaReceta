@@ -1,0 +1,29 @@
+{
+ "nombre": "Batido de plátano y avena",
+ "categoria": "desayunos",
+ "emoji": "🥤",
+ "minutos": 5,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "leche-semi",
+   "q": 400,
+   "u": "ml"
+  },
+  {
+   "i": "platano",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "avena",
+   "q": 40,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Pela los plátanos y trocéalos.",
+  "Tritúralos con la leche y la avena hasta que quede fino.",
+  "Sirve frío."
+ ]
+}

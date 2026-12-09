@@ -1,0 +1,40 @@
+{
+ "nombre": "Tortilla de patatas con cebolla",
+ "categoria": "huevos",
+ "emoji": "🍳",
+ "minutos": 40,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "patata",
+   "q": 500,
+   "u": "g"
+  },
+  {
+   "i": "huevo",
+   "q": 4,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 60,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Pela las patatas y córtalas en láminas finas. Pica la cebolla.",
+  "Pocha las patatas y la cebolla en el aceite a fuego medio-bajo unos 20 minutos, sin que se doren. Escúrrelas.",
+  "Bate los huevos con la sal y mézclalos con las patatas. Deja reposar 5 minutos.",
+  "Cuaja la mezcla en una sartén con un poco de aceite, 3-4 minutos por lado, dándole la vuelta con un plato."
+ ]
+}

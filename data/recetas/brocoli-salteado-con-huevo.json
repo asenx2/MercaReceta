@@ -1,0 +1,40 @@
+{
+ "nombre": "Brócoli salteado con ajo y huevo",
+ "categoria": "huevos",
+ "emoji": "🥦",
+ "minutos": 20,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "brocoli",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "huevo",
+   "q": 3,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Separa el brócoli en ramilletes y cuécelo 5 minutos en agua con sal. Escúrrelo.",
+  "Dora los ajos laminados en el aceite y añade el brócoli. Saltea 3 minutos.",
+  "Bate los huevos con un poco de sal y viértelos sobre el brócoli.",
+  "Remueve a fuego suave hasta que cuajen."
+ ]
+}

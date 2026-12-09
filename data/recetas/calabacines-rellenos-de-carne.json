@@ -1,0 +1,50 @@
+{
+ "nombre": "Calabacines rellenos de carne",
+ "categoria": "verduras",
+ "emoji": "🥒",
+ "minutos": 50,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "calabacin",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "carne-picada",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "tomate-triturado",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "queso-rallado",
+   "q": 40,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Precalienta el horno a 200 °C. Corta los calabacines a lo largo y vacíalos con una cuchara.",
+  "Sofríe la cebolla y la pulpa picada, añade la carne y el tomate y cocina 12 minutos.",
+  "Rellena los calabacines y cúbrelos con el queso.",
+  "Hornea 25 minutos."
+ ]
+}

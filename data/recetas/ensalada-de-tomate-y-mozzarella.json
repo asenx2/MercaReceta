@@ -1,0 +1,45 @@
+{
+ "nombre": "Ensalada de tomate y mozzarella con pan",
+ "categoria": "verduras",
+ "emoji": "🍅",
+ "minutos": 10,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "tomate-ensalada",
+   "q": 3,
+   "u": "ud"
+  },
+  {
+   "i": "mozzarella",
+   "q": 125,
+   "u": "g"
+  },
+  {
+   "i": "pan",
+   "q": 80,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 1,
+   "u": "g"
+  },
+  {
+   "i": "oregano",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Corta los tomates y la mozzarella en rodajas.",
+  "Alterna las rodajas en un plato.",
+  "Aliña con el aceite, la sal y el orégano.",
+  "Sirve con el pan."
+ ]
+}

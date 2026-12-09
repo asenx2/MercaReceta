@@ -1,0 +1,45 @@
+{
+ "nombre": "Pimientos del piquillo rellenos de atún",
+ "categoria": "pescado",
+ "emoji": "🫑",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "piquillo",
+   "q": 275,
+   "u": "g"
+  },
+  {
+   "i": "atun",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "tomate-frito",
+   "q": 150,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Pica la cebolla y pochala en el aceite 8 minutos.",
+  "Mezcla con el atún escurrido y un poco del tomate.",
+  "Rellena los pimientos con la mezcla.",
+  "Colócalos en una cazuela con el resto del tomate y calienta 8 minutos."
+ ]
+}

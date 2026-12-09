@@ -1,0 +1,45 @@
+{
+ "nombre": "Costillas de cerdo al horno con patatas",
+ "categoria": "carnes",
+ "emoji": "🍖",
+ "minutos": 75,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "costilla-cerdo",
+   "q": 500,
+   "u": "g"
+  },
+  {
+   "i": "patata",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "pimenton",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 10,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Precalienta el horno a 190 °C. Mezcla el pimentón, la sal, el ajo picado y el aceite y unta las costillas.",
+  "Colócalas en una bandeja y hornea 30 minutos.",
+  "Añade las patatas en gajos con un poco de sal y vuelve al horno 40 minutos, dando la vuelta a las costillas a mitad.",
+  "Sirve cuando estén doradas."
+ ]
+}

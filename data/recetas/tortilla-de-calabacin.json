@@ -1,0 +1,40 @@
+{
+ "nombre": "Tortilla de calabacín",
+ "categoria": "huevos",
+ "emoji": "🍳",
+ "minutos": 25,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "huevo",
+   "q": 4,
+   "u": "ud"
+  },
+  {
+   "i": "calabacin",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 30,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Corta el calabacín y la cebolla en dados pequeños.",
+  "Pochalos en el aceite 12 minutos y escúrrelos.",
+  "Mézclalos con los huevos batidos y la sal.",
+  "Cuaja la tortilla en una sartén 3-4 minutos por lado."
+ ]
+}

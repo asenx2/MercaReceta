@@ -1,0 +1,40 @@
+{
+ "nombre": "Coliflor gratinada con queso",
+ "categoria": "verduras",
+ "emoji": "🥦",
+ "minutos": 40,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "coliflor",
+   "q": 600,
+   "u": "g"
+  },
+  {
+   "i": "queso-rallado",
+   "q": 60,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Precalienta el horno a 200 °C. Separa la coliflor en ramilletes y cuécela 8 minutos en agua con sal.",
+  "Escúrrela y colócala en una fuente con el ajo picado y el aceite.",
+  "Cubre con el queso rallado.",
+  "Gratina 15 minutos hasta que se dore."
+ ]
+}

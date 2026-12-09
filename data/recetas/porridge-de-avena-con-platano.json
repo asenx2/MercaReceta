@@ -1,0 +1,29 @@
+{
+ "nombre": "Porridge de avena con plátano",
+ "categoria": "desayunos",
+ "emoji": "🥣",
+ "minutos": 10,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "avena",
+   "q": 80,
+   "u": "g"
+  },
+  {
+   "i": "leche-semi",
+   "q": 300,
+   "u": "ml"
+  },
+  {
+   "i": "platano",
+   "q": 2,
+   "u": "ud"
+  }
+ ],
+ "pasos": [
+  "Calienta la leche en un cazo con la avena a fuego medio.",
+  "Remueve 5 minutos hasta que espese.",
+  "Corta el plátano en rodajas y sírvelo por encima."
+ ]
+}

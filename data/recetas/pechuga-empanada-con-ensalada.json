@@ -1,0 +1,50 @@
+{
+ "nombre": "Pechuga empanada con ensalada",
+ "categoria": "carnes",
+ "emoji": "🥪",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "pechuga-pollo",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "huevo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pan-rallado",
+   "q": 50,
+   "u": "g"
+  },
+  {
+   "i": "lechuga-iceberg",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 30,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Corta la pechuga en filetes finos y sálalos.",
+  "Pásalos por huevo batido y por pan rallado.",
+  "Fríelos en el aceite caliente 3 minutos por lado y escúrrelos en papel de cocina.",
+  "Sirve con la lechuga y el tomate troceados."
+ ]
+}

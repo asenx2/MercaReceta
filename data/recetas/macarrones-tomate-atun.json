@@ -1,0 +1,45 @@
+{
+ "nombre": "Macarrones con tomate y atún",
+ "categoria": "pasta-arroz",
+ "emoji": "🍝",
+ "minutos": 20,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "macarron",
+   "q": 160,
+   "u": "g"
+  },
+  {
+   "i": "tomate-frito",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "atun",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 4,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece los macarrones en agua con sal el tiempo que indique el paquete.",
+  "Mientras, pica la cebolla y sofríela en el aceite hasta que esté transparente.",
+  "Añade el tomate frito y deja que se caliente 5 minutos.",
+  "Incorpora el atún escurrido y los macarrones escurridos. Mezcla y sirve."
+ ]
+}

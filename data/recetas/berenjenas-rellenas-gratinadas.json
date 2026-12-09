@@ -1,0 +1,50 @@
+{
+ "nombre": "Berenjenas rellenas de carne gratinadas",
+ "categoria": "carnes",
+ "emoji": "🍆",
+ "minutos": 50,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "berenjena",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "carne-picada",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "tomate-triturado",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "queso-rallado",
+   "q": 60,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Precalienta el horno a 200 °C. Parte las berenjenas por la mitad y hornéalas 25 minutos con un poco de sal.",
+  "Sofríe la cebolla picada en el aceite, añade la carne y dórala. Agrega el tomate y cocina 10 minutos.",
+  "Vacía parcialmente las berenjenas, pica la pulpa y mézclala con el relleno.",
+  "Rellena, cubre con el queso y gratina 10 minutos."
+ ]
+}

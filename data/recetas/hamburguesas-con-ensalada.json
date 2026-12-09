@@ -1,0 +1,55 @@
+{
+ "nombre": "Hamburguesas caseras con ensalada",
+ "categoria": "carnes",
+ "emoji": "🍔",
+ "minutos": 25,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "carne-picada",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "pan-rallado",
+   "q": 20,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "lechuga-iceberg",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "pimienta-negra",
+   "q": 0.5,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Mezcla la carne con el pan rallado, el ajo picado, sal y pimienta.",
+  "Forma dos hamburguesas y cocínalas en la plancha 4-5 minutos por lado.",
+  "Trocea la lechuga y el tomate y aliña con el aceite.",
+  "Sirve las hamburguesas con la ensalada."
+ ]
+}

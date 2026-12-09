@@ -1,0 +1,40 @@
+{
+ "nombre": "Crema de calabaza",
+ "categoria": "cremas",
+ "emoji": "🎃",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "calabaza",
+   "q": 600,
+   "u": "g"
+  },
+  {
+   "i": "patata",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 4,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Pela la calabaza y la patata y trocéalas. Pica la cebolla.",
+  "Sofríe la cebolla en el aceite y añade las verduras.",
+  "Cubre con agua, sala y cuece 20 minutos.",
+  "Tritura hasta que quede fina."
+ ]
+}

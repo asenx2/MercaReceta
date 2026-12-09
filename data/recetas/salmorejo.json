@@ -1,0 +1,45 @@
+{
+ "nombre": "Salmorejo con huevo duro",
+ "categoria": "cremas",
+ "emoji": "🍅",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "tomate-ensalada",
+   "q": 600,
+   "u": "g"
+  },
+  {
+   "i": "pan",
+   "q": 80,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 60,
+   "u": "ml"
+  },
+  {
+   "i": "huevo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece el huevo 10 minutos, enfríalo y pícalo.",
+  "Trocea los tomates y tritúralos con el pan, el ajo y la sal.",
+  "Con la batidora en marcha, añade el aceite poco a poco hasta que emulsione.",
+  "Enfría en la nevera al menos 1 hora y sirve con el huevo picado por encima."
+ ]
+}

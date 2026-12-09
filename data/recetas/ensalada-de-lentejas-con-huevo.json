@@ -1,0 +1,50 @@
+{
+ "nombre": "Ensalada de lentejas con huevo",
+ "categoria": "legumbres",
+ "emoji": "🥗",
+ "minutos": 20,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "lenteja-cocida",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "pimiento-rojo",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "huevo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 30,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece los huevos 10 minutos, enfríalos y pélalos.",
+  "Enjuaga y escurre las lentejas. Corta el tomate, el pimiento y la cebolla en dados pequeños.",
+  "Mezcla todo en una fuente y aliña con el aceite y la sal.",
+  "Coloca los huevos partidos por encima."
+ ]
+}

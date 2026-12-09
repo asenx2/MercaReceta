@@ -1,0 +1,55 @@
+{
+ "nombre": "Hummus casero con crudités",
+ "categoria": "legumbres",
+ "emoji": "🥕",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "garbanzo-cocido",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "limon",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 30,
+   "u": "ml"
+  },
+  {
+   "i": "comino",
+   "q": 1,
+   "u": "g"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  },
+  {
+   "i": "zanahoria",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "pepino",
+   "q": 1,
+   "u": "ud"
+  }
+ ],
+ "pasos": [
+  "Escurre los garbanzos y tritúralos con el zumo de limón, el ajo, el comino, la sal y la mitad del aceite.",
+  "Añade agua fría poco a poco hasta lograr una crema suave.",
+  "Sirve en un plato hondo con el resto del aceite por encima.",
+  "Corta la zanahoria y el pepino en bastones para mojar."
+ ]
+}

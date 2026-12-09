@@ -1,0 +1,61 @@
+{
+ "nombre": "Lentejas estofadas con verduras",
+ "categoria": "legumbres",
+ "emoji": "🍲",
+ "minutos": 45,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "lenteja-pardina",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "zanahoria",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "pimiento-verde",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-triturado",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 30,
+   "u": "ml"
+  },
+  {
+   "i": "pimenton",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "sal",
+   "q": 4,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Pica la cebolla, el pimiento y el ajo en trozos pequeños y pela las zanahorias en rodajas.",
+  "Calienta el aceite en una olla y sofríe la cebolla, el pimiento y el ajo a fuego medio 8 minutos.",
+  "Añade la zanahoria, el pimentón y el tomate. Remueve un minuto.",
+  "Incorpora las lentejas (sin remojo) y cubre con agua unos 3 dedos por encima. Sala.",
+  "Cuece a fuego suave 30-35 minutos, hasta que estén tiernas y el caldo algo espeso."
+ ]
+}

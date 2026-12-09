@@ -1,0 +1,44 @@
+{
+ "nombre": "Pita de huevo, jamón y tomate",
+ "categoria": "desayunos",
+ "emoji": "🥙",
+ "minutos": 10,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "pan-pita",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "huevo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "jamon-cocido",
+   "q": 60,
+   "u": "g"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 5,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Haz una tortilla francesa con los huevos y la sal en el aceite.",
+  "Calienta los panes de pita 20 segundos.",
+  "Rellénalos con la tortilla, el jamón y el tomate en rodajas."
+ ]
+}

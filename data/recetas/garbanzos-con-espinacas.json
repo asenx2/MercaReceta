@@ -1,0 +1,50 @@
+{
+ "nombre": "Garbanzos con espinacas",
+ "categoria": "legumbres",
+ "emoji": "🫘",
+ "minutos": 20,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "garbanzo-cocido",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "espinacas",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 3,
+   "u": "ud"
+  },
+  {
+   "i": "pimenton",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "comino",
+   "q": 1,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 30,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Escurre los garbanzos y lava las espinacas.",
+  "Dora los ajos laminados en el aceite sin que se quemen y retira la sartén del fuego.",
+  "Añade el pimentón y el comino, remueve rápido y vuelve al fuego con las espinacas hasta que se reduzcan.",
+  "Incorpora los garbanzos con un vaso de agua, sala y cuece 10 minutos, hasta que el caldo espese."
+ ]
+}

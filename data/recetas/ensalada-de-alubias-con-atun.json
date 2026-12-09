@@ -1,0 +1,45 @@
+{
+ "nombre": "Ensalada de alubias con atún",
+ "categoria": "legumbres",
+ "emoji": "🥗",
+ "minutos": 10,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "alubia-cocida",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "atun",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 30,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Enjuaga y escurre las alubias.",
+  "Corta el tomate en dados y la cebolla en tiras finas.",
+  "Mezcla todo con el atún escurrido.",
+  "Aliña con el aceite y la sal."
+ ]
+}

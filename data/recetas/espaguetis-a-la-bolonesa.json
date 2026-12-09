@@ -1,0 +1,60 @@
+{
+ "nombre": "Espaguetis a la boloñesa",
+ "categoria": "pasta-arroz",
+ "emoji": "🍝",
+ "minutos": 40,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "espagueti",
+   "q": 160,
+   "u": "g"
+  },
+  {
+   "i": "carne-picada",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "tomate-triturado",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "zanahoria",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 4,
+   "u": "g"
+  },
+  {
+   "i": "oregano",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Pica muy fino la cebolla, la zanahoria y el ajo, y sofríelos en el aceite 8 minutos.",
+  "Sube el fuego, añade la carne y deshazla con una cuchara hasta que pierda el color rosado.",
+  "Agrega el tomate, el orégano y la mitad de la sal. Cocina a fuego bajo 25 minutos.",
+  "Cuece los espaguetis en agua con el resto de la sal, escúrrelos y mézclalos con la salsa."
+ ]
+}

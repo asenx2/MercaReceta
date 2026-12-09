@@ -1,0 +1,49 @@
+{
+ "nombre": "Potaje de garbanzos con pollo y verduras",
+ "categoria": "legumbres",
+ "emoji": "🍲",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "garbanzo-cocido",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "pechuga-pollo",
+   "q": 150,
+   "u": "g"
+  },
+  {
+   "i": "zanahoria",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pimenton",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Dora el pollo en dados y retíralo.",
+  "Sofríe la cebolla y la zanahoria, añade el pimentón y los garbanzos escurridos con agua.",
+  "Vuelve a poner el pollo y cuece 15 minutos."
+ ]
+}

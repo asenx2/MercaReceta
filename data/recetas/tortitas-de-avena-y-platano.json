@@ -1,0 +1,40 @@
+{
+ "nombre": "Tortitas de avena y plátano",
+ "categoria": "desayunos",
+ "emoji": "🥞",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "avena",
+   "q": 100,
+   "u": "g"
+  },
+  {
+   "i": "platano",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "huevo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "yogur-natural",
+   "q": 125,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 10,
+   "u": "ml"
+  }
+ ],
+ "pasos": [
+  "Machaca los plátanos con un tenedor y mézclalos con los huevos, la avena y el yogur.",
+  "Deja reposar la masa 5 minutos.",
+  "Engrasa una sartén antiadherente con el aceite y cocina cucharadas de masa 2 minutos por lado.",
+  "Sirve calientes."
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "nombre": "Huevos revueltos con tostadas",
+ "categoria": "desayunos",
+ "emoji": "🍳",
+ "minutos": 10,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "huevo",
+   "q": 4,
+   "u": "ud"
+  },
+  {
+   "i": "pan",
+   "q": 80,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 10,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Tuesta el pan.",
+  "Bate los huevos con la sal.",
+  "Cuájalos en una sartén con el aceite a fuego bajo, removiendo, hasta que estén cremosos.",
+  "Sirve sobre las tostadas."
+ ]
+}

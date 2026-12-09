@@ -1,0 +1,44 @@
+{
+ "nombre": "Crema de coliflor",
+ "categoria": "cremas",
+ "emoji": "🥣",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "coliflor",
+   "q": 500,
+   "u": "g"
+  },
+  {
+   "i": "patata",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "leche-semi",
+   "q": 150,
+   "u": "ml"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Separa la coliflor en ramilletes; pela la patata y trocéala.",
+  "Sofríe la cebolla en el aceite, añade la coliflor y la patata y cubre con agua. Cuece 20 minutos.",
+  "Agrega la leche y la sal y tritura."
+ ]
+}

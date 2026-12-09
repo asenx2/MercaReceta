@@ -1,0 +1,50 @@
+{
+ "nombre": "Caballa con pisto rápido",
+ "categoria": "pescado",
+ "emoji": "🐟",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "caballa-aceite",
+   "q": 170,
+   "u": "g"
+  },
+  {
+   "i": "calabacin",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pimiento-rojo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-triturado",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Corta la cebolla, el pimiento y el calabacín en dados pequeños.",
+  "Pocha la cebolla y el pimiento en el aceite 8 minutos y añade el calabacín.",
+  "Agrega el tomate y la sal y cocina 15 minutos.",
+  "Sirve el pisto con la caballa escurrida por encima."
+ ]
+}

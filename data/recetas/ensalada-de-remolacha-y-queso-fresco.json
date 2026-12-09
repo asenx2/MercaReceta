@@ -1,0 +1,34 @@
+{
+ "nombre": "Ensalada de remolacha y queso fresco",
+ "categoria": "verduras",
+ "emoji": "🟣",
+ "minutos": 10,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "remolacha",
+   "q": 450,
+   "u": "g"
+  },
+  {
+   "i": "queso-fresco",
+   "q": 100,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Corta la remolacha cocida en dados.",
+  "Desmenuza el queso fresco por encima.",
+  "Aliña con el aceite y la sal."
+ ]
+}

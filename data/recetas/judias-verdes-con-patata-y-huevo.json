@@ -1,0 +1,45 @@
+{
+ "nombre": "Judías verdes con patata y huevo",
+ "categoria": "huevos",
+ "emoji": "🫛",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "judia-verde",
+   "q": 350,
+   "u": "g"
+  },
+  {
+   "i": "patata",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "huevo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Limpia y trocea las judías. Pela la patata y córtala en dados.",
+  "Cuece las judías y la patata 15 minutos en agua con sal. Escúrrelas.",
+  "Dora el ajo laminado en el aceite y rehoga las verduras.",
+  "Sirve con los huevos cocidos partidos por encima."
+ ]
+}

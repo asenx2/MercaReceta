@@ -1,0 +1,4 @@
+scripts/.cache/
+node_modules/
+data/monsieur-cuisine/
+.playwright-mcp/

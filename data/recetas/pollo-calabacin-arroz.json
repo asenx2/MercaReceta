@@ -1,0 +1,51 @@
+{
+ "nombre": "Pollo con calabacín y arroz",
+ "categoria": "carnes",
+ "emoji": "🍗",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "pechuga-pollo",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "calabacin",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "arroz-largo",
+   "q": 140,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "pimienta-negra",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece el arroz en agua con sal según el paquete y escúrrelo.",
+  "Corta el pollo en tacos, y el calabacín en dados. Lamina el ajo.",
+  "Dora el pollo con el aceite, la sal y la pimienta en una sartén grande, unos 6 minutos.",
+  "Añade el ajo y el calabacín y cocina 8 minutos más, hasta que esté tierno.",
+  "Sirve sobre el arroz."
+ ]
+}

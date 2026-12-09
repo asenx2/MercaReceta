@@ -1,0 +1,40 @@
+{
+ "nombre": "Macarrones gratinados con jamón",
+ "categoria": "pasta-arroz",
+ "emoji": "🧀",
+ "minutos": 35,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "macarron",
+   "q": 160,
+   "u": "g"
+  },
+  {
+   "i": "tomate-frito",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "jamon-cocido",
+   "q": 100,
+   "u": "g"
+  },
+  {
+   "i": "queso-rallado",
+   "q": 50,
+   "u": "g"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Precalienta el horno a 200 °C. Cuece los macarrones en agua con sal y escúrrelos.",
+  "Mezcla con el tomate frito y el jamón en tacos.",
+  "Pasa a una fuente y cubre con el queso.",
+  "Gratina 10-12 minutos hasta que se dore."
+ ]
+}

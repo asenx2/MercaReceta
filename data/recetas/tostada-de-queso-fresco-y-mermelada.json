@@ -1,0 +1,29 @@
+{
+ "nombre": "Tostada de queso fresco y mermelada",
+ "categoria": "desayunos",
+ "emoji": "🍓",
+ "minutos": 5,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "pan",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "queso-fresco",
+   "q": 100,
+   "u": "g"
+  },
+  {
+   "i": "mermelada",
+   "q": 30,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Tuesta el pan.",
+  "Unta el queso fresco.",
+  "Remata con la mermelada."
+ ]
+}

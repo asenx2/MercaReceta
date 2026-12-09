@@ -1,0 +1,45 @@
+{
+ "nombre": "Pollo al limón con arroz",
+ "categoria": "carnes",
+ "emoji": "🍋",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "pechuga-pollo",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "limon",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "arroz-largo",
+   "q": 140,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece el arroz en agua con sal y escúrrelo.",
+  "Corta el pollo en filetes y dóralo con el aceite y el ajo laminado.",
+  "Añade el zumo de limón y cocina 3 minutos hasta que se reduzca.",
+  "Sirve sobre el arroz con rodajas de limón."
+ ]
+}

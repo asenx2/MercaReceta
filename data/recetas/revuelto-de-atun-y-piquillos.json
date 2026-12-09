@@ -1,0 +1,39 @@
+{
+ "nombre": "Revuelto de atún y piquillos",
+ "categoria": "pescado",
+ "emoji": "🥚",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "huevo",
+   "q": 4,
+   "u": "ud"
+  },
+  {
+   "i": "atun",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "piquillo",
+   "q": 100,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Corta los piquillos en tiras y saltéalos 2 minutos en el aceite.",
+  "Añade el atún escurrido.",
+  "Agrega los huevos batidos con la sal y remueve hasta que cuajen."
+ ]
+}

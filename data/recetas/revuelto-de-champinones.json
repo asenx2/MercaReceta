@@ -1,0 +1,40 @@
+{
+ "nombre": "Revuelto de champiñones",
+ "categoria": "huevos",
+ "emoji": "🍄",
+ "minutos": 15,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "champinon",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "huevo",
+   "q": 4,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Lamina los champiñones y los ajos.",
+  "Saltea los ajos 1 minuto en el aceite y añade los champiñones hasta que suelten el agua y se doren.",
+  "Bate los huevos con la sal y viértelos en la sartén.",
+  "Remueve a fuego suave hasta que cuajen pero queden jugosos."
+ ]
+}

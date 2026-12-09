@@ -1,0 +1,54 @@
+{
+ "nombre": "Lentejas con chorizo y patata",
+ "categoria": "legumbres",
+ "emoji": "🥘",
+ "minutos": 45,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "lenteja-pardina",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "chorizo",
+   "q": 60,
+   "u": "g"
+  },
+  {
+   "i": "patata",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "zanahoria",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pimenton",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 10,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Sofríe la cebolla, la zanahoria y el chorizo en rodajas en el aceite 8 minutos.",
+  "Añade el pimentón y las lentejas y cubre con agua. Cuece 20 minutos.",
+  "Agrega la patata en dados y cuece 15-20 minutos más."
+ ]
+}

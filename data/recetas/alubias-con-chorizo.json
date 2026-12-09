@@ -1,0 +1,45 @@
+{
+ "nombre": "Alubias con chorizo",
+ "categoria": "legumbres",
+ "emoji": "🫘",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "alubia-cocida",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "chorizo",
+   "q": 80,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pimenton",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 10,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Corta el chorizo en rodajas y la cebolla en trozos pequeños.",
+  "Sofríe el chorizo en el aceite 3 minutos y añade la cebolla 8 minutos más.",
+  "Agrega el pimentón y las alubias escurridas con un vaso de agua.",
+  "Cuece 12 minutos a fuego suave y rectifica de sal."
+ ]
+}

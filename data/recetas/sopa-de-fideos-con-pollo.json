@@ -1,0 +1,50 @@
+{
+ "nombre": "Sopa de fideos con pollo y verduras",
+ "categoria": "cremas",
+ "emoji": "🍜",
+ "minutos": 35,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "fideo",
+   "q": 100,
+   "u": "g"
+  },
+  {
+   "i": "pechuga-pollo",
+   "q": 150,
+   "u": "g"
+  },
+  {
+   "i": "zanahoria",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "patata",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 4,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Corta el pollo en dados pequeños y las verduras en trocitos.",
+  "Dora el pollo en el aceite, añade la cebolla y la zanahoria y rehoga 5 minutos.",
+  "Agrega la patata, cubre con 1 litro de agua, sala y cuece 15 minutos.",
+  "Echa los fideos y cuece 5 minutos más. Deja reposar un momento antes de servir."
+ ]
+}

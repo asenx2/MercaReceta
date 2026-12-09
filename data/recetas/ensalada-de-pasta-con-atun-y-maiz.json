@@ -1,0 +1,50 @@
+{
+ "nombre": "Ensalada de pasta con atún y maíz",
+ "categoria": "pasta-arroz",
+ "emoji": "🥗",
+ "minutos": 20,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "macarron",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "atun",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "maiz-dulce",
+   "q": 100,
+   "u": "g"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 25,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece los macarrones, escúrrelos y enfríalos bajo el grifo.",
+  "Corta el tomate y la cebolla.",
+  "Mezcla todo con el atún y el maíz escurridos.",
+  "Aliña con aceite y sal."
+ ]
+}

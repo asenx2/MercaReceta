@@ -1,0 +1,45 @@
+{
+ "nombre": "Crema de verduras variadas",
+ "categoria": "cremas",
+ "emoji": "🥣",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "zanahoria",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "patata",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "calabacin",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 4,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Pela y trocea todas las verduras.",
+  "Sofríe la cebolla en el aceite y añade el resto.",
+  "Cubre con agua, sala y cuece 20 minutos.",
+  "Tritura hasta que quede fina."
+ ]
+}

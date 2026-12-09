@@ -1,0 +1,50 @@
+{
+ "nombre": "Ensalada de arroz con atún y maíz",
+ "categoria": "pasta-arroz",
+ "emoji": "🥗",
+ "minutos": 25,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "arroz-largo",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "atun",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "maiz-dulce",
+   "q": 100,
+   "u": "g"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 30,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece el arroz en agua con sal, escúrrelo y enfríalo bajo el grifo.",
+  "Corta el tomate en dados y la cebolla muy fina.",
+  "Mezcla el arroz con el atún escurrido, el maíz, el tomate y la cebolla.",
+  "Aliña con el aceite y la sal y sirve fría."
+ ]
+}

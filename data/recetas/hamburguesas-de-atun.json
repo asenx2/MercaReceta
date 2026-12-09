@@ -1,0 +1,54 @@
+{
+ "nombre": "Hamburguesas de atún con ensalada",
+ "categoria": "pescado",
+ "emoji": "🍔",
+ "minutos": 25,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "atun",
+   "q": 240,
+   "u": "g"
+  },
+  {
+   "i": "huevo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pan-rallado",
+   "q": 30,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "lechuga-iceberg",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 1,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Mezcla el atún escurrido con el huevo, el pan rallado y la cebolla muy picada.",
+  "Forma dos hamburguesas y dóralas en la sartén con un poco de aceite 3 minutos por lado.",
+  "Sirve con la lechuga y el tomate aliñados con el resto del aceite."
+ ]
+}

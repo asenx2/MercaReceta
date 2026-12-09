@@ -1,0 +1,55 @@
+{
+ "nombre": "Arroz con pollo y verduras",
+ "categoria": "pasta-arroz",
+ "emoji": "🍗",
+ "minutos": 35,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "arroz-largo",
+   "q": 140,
+   "u": "g"
+  },
+  {
+   "i": "pechuga-pollo",
+   "q": 250,
+   "u": "g"
+  },
+  {
+   "i": "pimiento-rojo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "zanahoria",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "guisante",
+   "q": 100,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 25,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Corta el pollo en tacos y dóralo en el aceite. Retíralo.",
+  "Sofríe la cebolla, el pimiento y la zanahoria picados 8 minutos.",
+  "Añade el arroz, remueve y vuelve a poner el pollo con los guisantes.",
+  "Cubre con el doble de agua que de arroz, sala y cuece 15 minutos."
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "nombre": "Lasaña de carne con bechamel ligera",
+ "categoria": "pasta-arroz",
+ "emoji": "🍝",
+ "minutos": 70,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "placas-lasana",
+   "q": 100,
+   "u": "g"
+  },
+  {
+   "i": "carne-picada",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "tomate-frito",
+   "q": 250,
+   "u": "g"
+  },
+  {
+   "i": "queso-rallado",
+   "q": 40,
+   "u": "g"
+  },
+  {
+   "i": "leche-semi",
+   "q": 200,
+   "u": "ml"
+  },
+  {
+   "i": "harina",
+   "q": 20,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 10,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Dora la carne en una sartén, añade el tomate y cocina 10 minutos.",
+  "Bechamel: calienta el aceite, tuesta la harina 1 minuto y añade la leche poco a poco removiendo hasta que espese. Sala.",
+  "En una fuente alterna capas de placas, carne y bechamel. Termina con bechamel y el queso.",
+  "Hornea 30 minutos a 190 °C."
+ ]
+}

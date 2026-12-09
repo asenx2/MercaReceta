@@ -1,0 +1,50 @@
+{
+ "nombre": "Ensalada de garbanzos y atún",
+ "categoria": "legumbres",
+ "emoji": "🥗",
+ "minutos": 10,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "garbanzo-cocido",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "atun",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "tomate-pera",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "pepino",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 30,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Enjuaga y escurre los garbanzos.",
+  "Corta el tomate y el pepino en dados y la cebolla en tiras muy finas.",
+  "Mezcla todo en un bol con el atún escurrido.",
+  "Aliña con el aceite y la sal, y sirve fría."
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "nombre": "Garbanzos con calabaza y comino",
+ "categoria": "legumbres",
+ "emoji": "🎃",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "garbanzo-cocido",
+   "q": 400,
+   "u": "g"
+  },
+  {
+   "i": "calabaza",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "pimenton",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "comino",
+   "q": 1,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Pela la calabaza y córtala en dados. Pica la cebolla y el ajo.",
+  "Sofríelos en el aceite 6 minutos, añade el pimentón y el comino.",
+  "Agrega la calabaza, los garbanzos escurridos y agua hasta cubrir a medias.",
+  "Cuece 15 minutos, hasta que la calabaza esté tierna."
+ ]
+}

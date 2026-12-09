@@ -1,0 +1,45 @@
+{
+ "nombre": "Crema de champiñones",
+ "categoria": "cremas",
+ "emoji": "🍄",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "champinon",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "patata",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "leche-semi",
+   "q": 200,
+   "u": "ml"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Lamina los champiñones, pela y trocea la patata y pica la cebolla.",
+  "Sofríe la cebolla y los champiñones en el aceite 8 minutos.",
+  "Añade la patata, agua hasta cubrir y la sal. Cuece 15 minutos.",
+  "Agrega la leche, tritura hasta que quede fina y calienta sin que hierva."
+ ]
+}

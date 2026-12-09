@@ -1,0 +1,50 @@
+{
+ "nombre": "Cerdo con pimientos y cebolla",
+ "categoria": "carnes",
+ "emoji": "🫑",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "taquito-cerdo",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "pimiento-rojo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pimiento-verde",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "pimenton",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Corta los pimientos y la cebolla en tiras.",
+  "Dora el cerdo con sal en el aceite caliente 6 minutos y retíralo.",
+  "En la misma sartén cocina las verduras 10 minutos.",
+  "Vuelve a poner la carne, añade el pimentón y cocina 5 minutos más."
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "nombre": "Salchichas con tomate y patatas",
+ "categoria": "carnes",
+ "emoji": "🌭",
+ "minutos": 30,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "salchicha",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "tomate-frito",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "patata",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 15,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Pela las patatas, córtalas en dados y fríelas suavemente en el aceite 12 minutos.",
+  "Corta las salchichas en trozos y añádelas a la sartén 4 minutos.",
+  "Agrega el tomate frito con sal y cocina 5 minutos más."
+ ]
+}

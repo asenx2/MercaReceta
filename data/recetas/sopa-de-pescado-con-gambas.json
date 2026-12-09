@@ -1,0 +1,44 @@
+{
+ "nombre": "Sopa de pescado con gambas y arroz",
+ "categoria": "cremas",
+ "emoji": "🍤",
+ "minutos": 25,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "caldo-pescado",
+   "q": 600,
+   "u": "ml"
+  },
+  {
+   "i": "arroz-largo",
+   "q": 60,
+   "u": "g"
+  },
+  {
+   "i": "gamba-cocida",
+   "q": 150,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pimenton",
+   "q": 2,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 10,
+   "u": "ml"
+  }
+ ],
+ "pasos": [
+  "Sofríe el ajo picado en el aceite, añade el pimentón y el caldo de pescado.",
+  "Cuando hierva, echa el arroz y cuece 15 minutos.",
+  "Añade las gambas los últimos 2 minutos."
+ ]
+}

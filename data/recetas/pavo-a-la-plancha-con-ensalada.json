@@ -1,0 +1,50 @@
+{
+ "nombre": "Pavo a la plancha con ensalada",
+ "categoria": "carnes",
+ "emoji": "🥗",
+ "minutos": 20,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "pavo-filete",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "lechuga-iceberg",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pepino",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "limon",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 30,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Sazona los filetes con sal y unas gotas de limón.",
+  "Cocínalos en una plancha o sartén con un poco del aceite 3-4 minutos por lado.",
+  "Trocea la lechuga, el tomate y el pepino.",
+  "Aliña la ensalada con el resto del aceite, el zumo de limón y sal, y sírvela con el pavo."
+ ]
+}

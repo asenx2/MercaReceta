@@ -1,0 +1,55 @@
+{
+ "nombre": "Lentejas con arroz",
+ "categoria": "legumbres",
+ "emoji": "🥘",
+ "minutos": 45,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "lenteja-pardina",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "arroz-largo",
+   "q": 60,
+   "u": "g"
+  },
+  {
+   "i": "zanahoria",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "pimenton",
+   "q": 3,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Sofríe la cebolla, el ajo y la zanahoria picados en el aceite 8 minutos.",
+  "Añade el pimentón y las lentejas y cubre con agua. Cuece 25 minutos.",
+  "Incorpora el arroz y más agua si hace falta; cuece 15 minutos.",
+  "Sala y deja reposar 5 minutos."
+ ]
+}

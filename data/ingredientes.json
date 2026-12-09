@@ -1,0 +1,1839 @@
+{
+"lenteja-pardina": {
+"nombre": "Lenteja pardina (seca)",
+"productos": [
+5330
+],
+"kcal": 340,
+"prot": 24,
+"grasa": 1.5,
+"hc": 52
+},
+"cebolla": {
+"nombre": "Cebolla",
+"productos": [
+69089,
+69079
+],
+"g_ud": 150,
+"kcal": 40,
+"prot": 1.1,
+"grasa": 0.1,
+"hc": 9
+},
+"zanahoria": {
+"nombre": "Zanahoria",
+"productos": [
+69669,
+69586
+],
+"g_ud": 80,
+"kcal": 41,
+"prot": 0.9,
+"grasa": 0.2,
+"hc": 9.6
+},
+"ajo": {
+"nombre": "Ajo (dientes)",
+"productos": [
+69297
+],
+"g_ud": 4,
+"kcal": 149,
+"prot": 6.4,
+"grasa": 0.5,
+"hc": 33
+},
+"pimiento-verde": {
+"nombre": "Pimiento verde",
+"productos": [
+69320
+],
+"g_ud": 110,
+"kcal": 20,
+"prot": 0.9,
+"grasa": 0.2,
+"hc": 4.6
+},
+"tomate-triturado": {
+"nombre": "Tomate triturado",
+"productos": [
+16044,
+16043
+],
+"kcal": 24,
+"prot": 1.2,
+"grasa": 0.2,
+"hc": 4
+},
+"patata": {
+"nombre": "Patata",
+"productos": [
+69066,
+69448,
+69166
+],
+"g_ud": 220,
+"kcal": 77,
+"prot": 2,
+"grasa": 0.1,
+"hc": 17
+},
+"huevo": {
+"nombre": "Huevo",
+"productos": [
+31310,
+15768
+],
+"g_ud": 60,
+"kcal": 143,
+"prot": 12.6,
+"grasa": 9.5,
+"hc": 0.7
+},
+"macarron": {
+"nombre": "Macarrón (seco)",
+"productos": [
+6326,
+6250
+],
+"kcal": 360,
+"prot": 12,
+"grasa": 1.5,
+"hc": 72
+},
+"tomate-frito": {
+"nombre": "Tomate frito",
+"productos": [
+17131,
+17108
+],
+"kcal": 82,
+"prot": 1.4,
+"grasa": 4.5,
+"hc": 8
+},
+"atun": {
+"nombre": "Atún al natural (escurrido)",
+"productos": [
+12911
+],
+"kcal": 108,
+"prot": 24,
+"grasa": 1,
+"hc": 0
+},
+"garbanzo-cocido": {
+"nombre": "Garbanzo cocido (escurrido)",
+"productos": [
+26039,
+26029
+],
+"kcal": 126,
+"prot": 8,
+"grasa": 2.6,
+"hc": 17.7
+},
+"tomate-pera": {
+"nombre": "Tomate pera",
+"productos": [
+69912
+],
+"g_ud": 140,
+"kcal": 18,
+"prot": 0.9,
+"grasa": 0.2,
+"hc": 3.9
+},
+"pepino": {
+"nombre": "Pepino",
+"productos": [
+69584
+],
+"g_ud": 190,
+"kcal": 12,
+"prot": 0.6,
+"grasa": 0.1,
+"hc": 2
+},
+"pechuga-pollo": {
+"nombre": "Pechuga de pollo",
+"productos": [
+3724
+],
+"kcal": 110,
+"prot": 23,
+"grasa": 1.5,
+"hc": 0
+},
+"calabacin": {
+"nombre": "Calabacín",
+"productos": [
+69338
+],
+"g_ud": 360,
+"kcal": 17,
+"prot": 1.2,
+"grasa": 0.3,
+"hc": 3.1
+},
+"arroz-largo": {
+"nombre": "Arroz largo (seco)",
+"productos": [
+5063
+],
+"kcal": 355,
+"prot": 7,
+"grasa": 0.7,
+"hc": 78
+},
+"aceite-oliva": {
+"nombre": "Aceite de oliva",
+"despensa": true,
+"productos": [4740],
+"dens": 0.92,
+"kcal": 884,
+"prot": 0,
+"grasa": 100,
+"hc": 0
+},
+"sal": {
+"nombre": "Sal",
+"despensa": true,
+"productos": [19731],
+"kcal": 0,
+"prot": 0,
+"grasa": 0,
+"hc": 0
+},
+"pimenton": {
+"nombre": "Pimentón dulce",
+"despensa": true,
+"productos": [60573],
+"kcal": 282,
+"prot": 14,
+"grasa": 13,
+"hc": 54
+},
+"pimienta-negra": {
+"nombre": "Pimienta negra",
+"despensa": true,
+"productos": [34171],
+"kcal": 251,
+"prot": 10,
+"grasa": 3.3,
+"hc": 64
+},
+"espinacas": {
+"nombre": "Espinacas",
+"productos": [
+69984,
+69730
+],
+"kcal": 23,
+"prot": 2.9,
+"grasa": 0.4,
+"hc": 3.6
+},
+"salmon": {
+"nombre": "Lomo de salmón",
+"productos": [
+24511
+],
+"kcal": 200,
+"prot": 20,
+"grasa": 13,
+"hc": 0
+},
+"espagueti": {
+"nombre": "Espagueti (seco)",
+"productos": [
+6331,
+6245
+],
+"kcal": 360,
+"prot": 12,
+"grasa": 1.5,
+"hc": 72
+},
+"contramuslo-pollo": {
+"nombre": "Contramuslo de pollo",
+"productos": [
+2777
+],
+"kcal": 125,
+"prot": 19,
+"grasa": 5,
+"hc": 0
+},
+"carne-picada": {
+"nombre": "Carne picada de vacuno y cerdo",
+"productos": [
+2869,
+3453
+],
+"kcal": 240,
+"prot": 17,
+"grasa": 19,
+"hc": 0.5
+},
+"lechuga-iceberg": {
+"nombre": "Lechuga iceberg",
+"productos": [
+68130
+],
+"g_ud": 400,
+"kcal": 14,
+"prot": 0.9,
+"grasa": 0.1,
+"hc": 3
+},
+"pavo-filete": {
+"nombre": "Filetes de pechuga de pavo",
+"productos": [
+2794
+],
+"kcal": 105,
+"prot": 23,
+"grasa": 1,
+"hc": 0
+},
+"fideo": {
+"nombre": "Fideo (seco)",
+"productos": [
+6256
+],
+"kcal": 360,
+"prot": 12,
+"grasa": 1.5,
+"hc": 72
+},
+"guisante": {
+"nombre": "Guisantes (escurridos)",
+"productos": [
+16416,
+16415
+],
+"kcal": 70,
+"prot": 5.5,
+"grasa": 0.6,
+"hc": 9
+},
+"jamon-cocido": {
+"nombre": "Jamón cocido",
+"productos": [
+16352
+],
+"kcal": 105,
+"prot": 18,
+"grasa": 3,
+"hc": 1
+},
+"pan-rallado": {
+"nombre": "Pan rallado",
+"productos": [
+82219
+],
+"kcal": 390,
+"prot": 12,
+"grasa": 5,
+"hc": 75
+},
+"pan": {
+"nombre": "Pan (barra)",
+"productos": [
+83560
+],
+"kcal": 265,
+"prot": 9,
+"grasa": 3,
+"hc": 50
+},
+"champinon": {
+"nombre": "Champiñón",
+"productos": [
+26951
+],
+"kcal": 22,
+"prot": 3,
+"grasa": 0.3,
+"hc": 2.7
+},
+"pimiento-rojo": {
+"nombre": "Pimiento rojo",
+"productos": [
+69310
+],
+"g_ud": 200,
+"kcal": 26,
+"prot": 1,
+"grasa": 0.3,
+"hc": 6
+},
+"tomate-ensalada": {
+"nombre": "Tomate de ensalada",
+"productos": [
+69937
+],
+"g_ud": 270,
+"kcal": 18,
+"prot": 0.9,
+"grasa": 0.2,
+"hc": 3.9
+},
+"calabaza": {
+"nombre": "Calabaza",
+"productos": [
+3527
+],
+"kcal": 26,
+"prot": 1,
+"grasa": 0.1,
+"hc": 6.5
+},
+"maiz-dulce": {
+"nombre": "Maíz dulce (escurrido)",
+"productos": [
+16714,
+16712
+],
+"kcal": 85,
+"prot": 3,
+"grasa": 1.2,
+"hc": 16
+},
+"limon": {
+"nombre": "Limón",
+"productos": [
+3210
+],
+"g_ud": 100,
+"kcal": 29,
+"prot": 1.1,
+"grasa": 0.3,
+"hc": 9
+},
+"comino": {
+"nombre": "Comino",
+"despensa": true,
+"productos": [34120],
+"kcal": 375,
+"prot": 18,
+"grasa": 22,
+"hc": 44
+},
+"oregano": {
+"nombre": "Orégano",
+"despensa": true,
+"productos": [5598],
+"kcal": 265,
+"prot": 9,
+"grasa": 4,
+"hc": 69
+},
+"alubia-cocida": {
+"nombre": "Alubia cocida (escurrida)",
+"productos": [
+26000
+],
+"kcal": 115,
+"prot": 7.5,
+"grasa": 0.6,
+"hc": 20
+},
+"lenteja-cocida": {
+"nombre": "Lenteja cocida (escurrida)",
+"productos": [
+26030,
+26011
+],
+"kcal": 108,
+"prot": 9,
+"grasa": 0.4,
+"hc": 17
+},
+"gamba-cocida": {
+"nombre": "Gamba cocida",
+"productos": [
+87278
+],
+"kcal": 100,
+"prot": 21,
+"grasa": 1.5,
+"hc": 0
+},
+"caballa-aceite": {
+"nombre": "Caballa en aceite (escurrida)",
+"productos": [
+13628
+],
+"kcal": 200,
+"prot": 22,
+"grasa": 12,
+"hc": 0
+},
+"avena": {
+"nombre": "Avena molida",
+"productos": [
+16807
+],
+"kcal": 370,
+"prot": 13,
+"grasa": 7,
+"hc": 60
+},
+"platano": {
+"nombre": "Plátano",
+"productos": [
+3819
+],
+"g_ud": 120,
+"kcal": 90,
+"prot": 1.1,
+"grasa": 0.3,
+"hc": 22
+},
+"yogur-natural": {
+"nombre": "Yogur natural 0% MG",
+"productos": [
+20210
+],
+"kcal": 42,
+"prot": 4.5,
+"grasa": 0.2,
+"hc": 5.5
+},
+"leche-semi": {
+"nombre": "Leche semidesnatada",
+"productos": [
+10382
+],
+"dens": 1.03,
+"kcal": 46,
+"prot": 3.3,
+"grasa": 1.6,
+"hc": 4.8
+},
+"aguacate": {
+"nombre": "Aguacate",
+"productos": [
+3830
+],
+"g_ud": 150,
+"kcal": 160,
+"prot": 2,
+"grasa": 15,
+"hc": 2
+},
+"tortilla-trigo": {
+"nombre": "Tortilla de trigo",
+"productos": [
+80859
+],
+"g_ud": 60,
+"kcal": 310,
+"prot": 8.5,
+"grasa": 7,
+"hc": 52
+},
+"hummus": {
+"nombre": "Hummus",
+"productos": [
+80858
+],
+"kcal": 240,
+"prot": 7,
+"grasa": 18,
+"hc": 12
+},
+"brocoli": {
+"nombre": "Brócoli",
+"productos": [
+69580
+],
+"kcal": 34,
+"prot": 2.8,
+"grasa": 0.4,
+"hc": 6.6
+},
+"berenjena": {
+"nombre": "Berenjena",
+"productos": [
+69326
+],
+"g_ud": 360,
+"kcal": 25,
+"prot": 1,
+"grasa": 0.2,
+"hc": 5.9
+},
+"quinoa": {
+"nombre": "Quinoa (seca)",
+"productos": [
+9430
+],
+"kcal": 368,
+"prot": 14,
+"grasa": 6,
+"hc": 64
+},
+"tofu": {
+"nombre": "Tofu firme (escurrido)",
+"productos": [
+51097
+],
+"kcal": 130,
+"prot": 14,
+"grasa": 7,
+"hc": 2
+},
+"mozzarella": {
+"nombre": "Mozzarella fresca (escurrida)",
+"productos": [
+51050
+],
+"kcal": 250,
+"prot": 18,
+"grasa": 19,
+"hc": 1
+},
+"queso-rallado": {
+"nombre": "Queso rallado para fundir",
+"productos": [
+23621
+],
+"kcal": 330,
+"prot": 25,
+"grasa": 25,
+"hc": 1
+},
+"jamon-serrano": {
+"nombre": "Jamón serrano",
+"productos": [
+15628
+],
+"kcal": 240,
+"prot": 30,
+"grasa": 13,
+"hc": 0
+},
+"queso-cottage": {
+"nombre": "Queso cottage",
+"productos": [
+17461
+],
+"kcal": 98,
+"prot": 11,
+"grasa": 4,
+"hc": 3.4
+},
+"taquito-cerdo": {
+"nombre": "Taquitos de cerdo",
+"productos": [
+14943
+],
+"kcal": 150,
+"prot": 20,
+"grasa": 7,
+"hc": 0
+},
+"solomillo-pollo": {
+"nombre": "Solomillos de pollo",
+"productos": [
+2786
+],
+"kcal": 110,
+"prot": 22,
+"grasa": 2,
+"hc": 0
+},
+"chuleta-pavo": {
+"nombre": "Chuletas de pavo (contramuslo)",
+"productos": [
+14461
+],
+"kcal": 125,
+"prot": 19,
+"grasa": 5,
+"hc": 0
+},
+"judia-verde": {
+"nombre": "Judía verde",
+"productos": [
+68131
+],
+"kcal": 31,
+"prot": 1.8,
+"grasa": 0.2,
+"hc": 7
+},
+"coliflor": {
+"nombre": "Coliflor",
+"productos": [
+69220
+],
+"kcal": 25,
+"prot": 2,
+"grasa": 0.3,
+"hc": 5
+},
+"curry": {
+"nombre": "Curry en polvo",
+"despensa": true,
+"productos": [34125],
+"kcal": 325,
+"prot": 14,
+"grasa": 14,
+"hc": 58
+},
+"ternera-tacos": {
+"nombre": "Tacos de ternera para guisar",
+"productos": [
+2807
+],
+"kcal": 140,
+"prot": 20,
+"grasa": 6,
+"hc": 0
+},
+"ternera-filete": {
+"nombre": "Filetes de ternera",
+"productos": [
+2712
+],
+"kcal": 120,
+"prot": 21,
+"grasa": 4,
+"hc": 0
+},
+"piquillo": {
+"nombre": "Pimientos del piquillo (escurridos)",
+"productos": [
+16005,
+16008
+],
+"kcal": 30,
+"prot": 1,
+"grasa": 0.3,
+"hc": 5.5
+},
+"lomo-cerdo": {
+"nombre": "Filetes de lomo de cerdo",
+"productos": [
+2849
+],
+"kcal": 140,
+"prot": 21,
+"grasa": 6,
+"hc": 0
+},
+"costilla-cerdo": {
+"nombre": "Costillas de cerdo",
+"productos": [
+2811
+],
+"kcal": 200,
+"prot": 15,
+"grasa": 15,
+"hc": 0
+},
+"salchicha": {
+"nombre": "Salchichas cocidas de cerdo",
+"productos": [
+5815
+],
+"kcal": 260,
+"prot": 13,
+"grasa": 22,
+"hc": 2
+},
+"pollo-troceado": {
+"nombre": "Pollo troceado (con hueso)",
+"productos": [
+2779
+],
+"kcal": 150,
+"prot": 17,
+"grasa": 9,
+"hc": 0
+},
+"chorizo": {
+"nombre": "Chorizo oreado",
+"productos": [
+6048
+],
+"kcal": 420,
+"prot": 24,
+"grasa": 35,
+"hc": 2
+},
+"alcachofa": {
+"nombre": "Corazones de alcachofa (escurridos)",
+"productos": [
+11958
+],
+"kcal": 30,
+"prot": 2.5,
+"grasa": 0.2,
+"hc": 5
+},
+"fingers-merluza": {
+"nombre": "Fingers de merluza",
+"productos": [
+16562
+],
+"kcal": 200,
+"prot": 12,
+"grasa": 9,
+"hc": 17
+},
+"placas-lasana": {
+"nombre": "Placas de lasaña",
+"productos": [
+6856
+],
+"kcal": 355,
+"prot": 12,
+"grasa": 1.5,
+"hc": 72
+},
+"harina": {
+"nombre": "Harina de trigo",
+"productos": [
+29100
+],
+"kcal": 364,
+"prot": 10,
+"grasa": 1,
+"hc": 76
+},
+"almejas": {
+"nombre": "Almejas al natural (escurridas)",
+"productos": [
+18579
+],
+"kcal": 90,
+"prot": 15,
+"grasa": 2,
+"hc": 2
+},
+"arroz-integral": {
+"nombre": "Arroz integral (seco)",
+"productos": [
+5184
+],
+"kcal": 350,
+"prot": 7.5,
+"grasa": 2.5,
+"hc": 73
+},
+"mantequilla": {
+"nombre": "Mantequilla",
+"productos": [
+20716
+],
+"kcal": 740,
+"prot": 0.7,
+"grasa": 82,
+"hc": 0.6
+},
+"mermelada": {
+"nombre": "Mermelada",
+"productos": [
+15068
+],
+"kcal": 250,
+"prot": 0.4,
+"grasa": 0.1,
+"hc": 60
+},
+"pavo-lonchas": {
+"nombre": "Pechuga de pavo en lonchas",
+"productos": [
+5710
+],
+"kcal": 95,
+"prot": 17,
+"grasa": 2,
+"hc": 1.5
+},
+"queso-lonchas": {
+"nombre": "Queso en lonchas",
+"productos": [
+8180
+],
+"kcal": 350,
+"prot": 22,
+"grasa": 28,
+"hc": 2
+},
+"manzana": {
+"nombre": "Manzana",
+"productos": [
+3028
+],
+"g_ud": 170,
+"kcal": 52,
+"prot": 0.3,
+"grasa": 0.2,
+"hc": 12
+},
+"pera": {
+"nombre": "Pera",
+"productos": [
+3119
+],
+"g_ud": 150,
+"kcal": 57,
+"prot": 0.4,
+"grasa": 0.1,
+"hc": 14
+},
+"mandarina": {
+"nombre": "Mandarina",
+"productos": [
+3238
+],
+"g_ud": 80,
+"kcal": 45,
+"prot": 0.7,
+"grasa": 0.2,
+"hc": 10
+},
+"miel": {
+"nombre": "Miel",
+"productos": [
+15430
+],
+"kcal": 300,
+"prot": 0.3,
+"grasa": 0,
+"hc": 80
+},
+"cacao": {
+"nombre": "Cacao soluble",
+"productos": [
+8914
+],
+"kcal": 380,
+"prot": 6,
+"grasa": 3,
+"hc": 80
+},
+"kefir": {
+"nombre": "Kéfir natural",
+"productos": [
+20029
+],
+"kcal": 45,
+"prot": 3.5,
+"grasa": 1.5,
+"hc": 4
+},
+"queso-fresco": {
+"nombre": "Queso fresco batido",
+"productos": [
+17463
+],
+"kcal": 90,
+"prot": 12,
+"grasa": 2,
+"hc": 3
+},
+"pan-pita": {
+"nombre": "Pan de pita",
+"productos": [
+14378
+],
+"g_ud": 60,
+"kcal": 275,
+"prot": 9,
+"grasa": 1.2,
+"hc": 55
+},
+"caldo-pescado": {
+"nombre": "Caldo de pescado",
+"productos": [
+7325
+],
+"kcal": 5,
+"prot": 0.5,
+"grasa": 0.1,
+"hc": 0.5
+},
+"remolacha": {
+"nombre": "Remolacha cocida",
+"productos": [
+69523
+],
+"kcal": 45,
+"prot": 1.7,
+"grasa": 0.1,
+"hc": 9.6
+},
+"acelga": {
+"nombre": "Acelga",
+"productos": [
+69725
+],
+"kcal": 19,
+"prot": 1.8,
+"grasa": 0.2,
+"hc": 3.7
+},
+"setas": {
+"nombre": "Setas",
+"productos": [
+69653
+],
+"kcal": 25,
+"prot": 3,
+"grasa": 0.4,
+"hc": 3
+},
+"esparrago-verde": {
+"nombre": "Espárrago verde",
+"productos": [
+69656
+],
+"kcal": 22,
+"prot": 2.2,
+"grasa": 0.2,
+"hc": 3.9
+},
+"lombarda": {
+"nombre": "Col lombarda",
+"productos": [
+69251
+],
+"kcal": 31,
+"prot": 1.4,
+"grasa": 0.2,
+"hc": 7
+},
+"boquerones": {
+"nombre": "Boquerones en vinagre (escurridos)",
+"productos": [
+80405
+],
+"kcal": 130,
+"prot": 17,
+"grasa": 7,
+"hc": 0.5
+},
+"arroz-basmati": {
+"nombre": "Arroz basmati (seco)",
+"productos": [
+5002
+],
+"kcal": 350,
+"prot": 8,
+"grasa": 0.8,
+"hc": 77
+},
+"arroz-redondo": {
+"nombre": "Arroz redondo (seco)",
+"productos": [
+5044
+],
+"kcal": 355,
+"prot": 7,
+"grasa": 0.7,
+"hc": 78
+},
+"tortellini": {
+"nombre": "Tortellini de carne (pasta fresca)",
+"productos": [
+6142
+],
+"kcal": 290,
+"prot": 12,
+"grasa": 5,
+"hc": 48
+},
+"carne-picada-pollo": {
+"nombre": "Carne picada de pollo",
+"productos": [
+35774
+],
+"kcal": 143,
+"prot": 17,
+"grasa": 8,
+"hc": 0
+},
+"caldo-verduras": {
+"nombre": "Caldo de verduras",
+"productos": [18480],
+"kcal": 4,
+"prot": 0.2,
+"grasa": 0.1,
+"hc": 0.6
+},
+"caldo-pollo": {
+"nombre": "Caldo de pollo",
+"productos": [7313],
+"kcal": 6,
+"prot": 0.5,
+"grasa": 0.2,
+"hc": 0.8
+},
+"nata": {
+"nombre": "Nata para cocinar",
+"productos": [10117],
+"kcal": 300,
+"prot": 2.3,
+"grasa": 30,
+"hc": 3
+},
+"puerro": {
+"nombre": "Puerro",
+"productos": [68408],
+"kcal": 31,
+"prot": 1.5,
+"grasa": 0.3,
+"hc": 7
+},
+"apio": {
+"nombre": "Apio",
+"productos": [69275],
+"kcal": 16,
+"prot": 0.7,
+"grasa": 0.2,
+"hc": 3
+},
+"ricota": {
+"nombre": "Ricota",
+"productos": [51228],
+"kcal": 174,
+"prot": 11,
+"grasa": 13,
+"hc": 3
+},
+"panceta": {
+"nombre": "Panceta curada",
+"productos": [29606],
+"kcal": 380,
+"prot": 14,
+"grasa": 36,
+"hc": 0
+},
+"tomate-concentrado": {
+"nombre": "Tomate concentrado",
+"productos": [16074],
+"kcal": 82,
+"prot": 4.5,
+"grasa": 0.5,
+"hc": 15
+},
+"azucar": {
+"nombre": "Azúcar",
+"productos": [19897],
+"kcal": 400,
+"prot": 0,
+"grasa": 0,
+"hc": 100
+},
+"azucar-moreno": {
+"nombre": "Azúcar moreno",
+"productos": [22349],
+"kcal": 390,
+"prot": 0,
+"grasa": 0,
+"hc": 98
+},
+"parmesano": {
+"nombre": "Parmesano / grana padano",
+"productos": [51146],
+"kcal": 400,
+"prot": 36,
+"grasa": 28,
+"hc": 0
+},
+"pinones": {
+"nombre": "Piñones",
+"productos": [60869],
+"kcal": 670,
+"prot": 14,
+"grasa": 68,
+"hc": 4
+},
+"mostaza": {
+"nombre": "Mostaza",
+"productos": [23410],
+"kcal": 66,
+"prot": 4,
+"grasa": 4,
+"hc": 6
+},
+"vinagre-manzana": {
+"nombre": "Vinagre de manzana",
+"productos": [4957],
+"kcal": 21,
+"prot": 0,
+"grasa": 0,
+"hc": 0.9
+},
+"mayonesa": {
+"nombre": "Mayonesa",
+"productos": [13406],
+"kcal": 680,
+"prot": 1,
+"grasa": 75,
+"hc": 1
+},
+"repollo": {
+"nombre": "Repollo",
+"productos": [68462],
+"kcal": 25,
+"prot": 1.3,
+"grasa": 0.1,
+"hc": 5.8
+},
+"tomate-cherry": {
+"nombre": "Tomate cherry",
+"productos": [69990],
+"kcal": 18,
+"prot": 0.9,
+"grasa": 0.2,
+"hc": 3.9
+},
+"butifarra": {
+"nombre": "Butifarra fresca",
+"productos": [6044],
+"kcal": 300,
+"prot": 15,
+"grasa": 26,
+"hc": 1
+},
+"pasta-estrellas": {
+"nombre": "Pasta para sopa (estrellas)",
+"productos": [6363],
+"kcal": 360,
+"prot": 12,
+"grasa": 1.5,
+"hc": 72
+},
+"alubia-blanca": {
+"nombre": "Alubia blanca (seca)",
+"productos": [5124],
+"kcal": 340,
+"prot": 22,
+"grasa": 1.5,
+"hc": 60
+},
+"queso-untar": {
+"nombre": "Queso para untar",
+"productos": [51203],
+"kcal": 250,
+"prot": 6,
+"grasa": 23,
+"hc": 3.5
+},
+"guisante-congelado": {
+"nombre": "Guisantes congelados",
+"productos": [61200],
+"kcal": 80,
+"prot": 5.4,
+"grasa": 0.4,
+"hc": 10
+},
+"laurel": {
+"nombre": "Laurel",
+"despensa": true,
+"productos": [47994],
+"kcal": 313,
+"prot": 7,
+"grasa": 8,
+"hc": 75
+},
+"canela": {
+"nombre": "Canela molida",
+"despensa": true,
+"productos": [18791],
+"kcal": 247,
+"prot": 4,
+"grasa": 1.2,
+"hc": 80
+},
+"nuez-moscada": {
+"nombre": "Nuez moscada",
+"despensa": true,
+"productos": [34173],
+"kcal": 525,
+"prot": 6,
+"grasa": 36,
+"hc": 49
+},
+"perejil": {
+"nombre": "Perejil fresco",
+"productos": [69701],
+"kcal": 44,
+"prot": 3,
+"grasa": 0.8,
+"hc": 6
+},
+"albahaca": {
+"nombre": "Albahaca fresca",
+"productos": [69287],
+"kcal": 23,
+"prot": 3.2,
+"grasa": 0.6,
+"hc": 2.7
+},
+"cebollino": {
+"nombre": "Cebollino fresco",
+"productos": [69286],
+"kcal": 30,
+"prot": 3.3,
+"grasa": 0.7,
+"hc": 4.4
+},
+"romero": {
+"nombre": "Romero",
+"despensa": true,
+"productos": [14981],
+"kcal": 131,
+"prot": 3.3,
+"grasa": 5.9,
+"hc": 21
+},
+"cilantro": {
+"nombre": "Cilantro fresco",
+"productos": [69690],
+"kcal": 23,
+"prot": 2.1,
+"grasa": 0.5,
+"hc": 3.7
+},
+"tomate-seco": {
+"nombre": "Tomate seco en aceite",
+"productos": [16046],
+"kcal": 200,
+"prot": 5,
+"grasa": 12,
+"hc": 16
+},
+"leche-entera": {
+"nombre": "Leche entera",
+"productos": [10380],
+"dens": 1.03,
+"kcal": 64,
+"prot": 3.2,
+"grasa": 3.6,
+"hc": 4.7
+},
+"rucula": {
+"nombre": "Rúcula",
+"productos": [69753],
+"kcal": 25,
+"prot": 2.6,
+"grasa": 0.7,
+"hc": 3.7
+},
+"feta": {
+"nombre": "Queso feta",
+"productos": [51197],
+"kcal": 270,
+"prot": 16,
+"grasa": 22,
+"hc": 1.5
+},
+"harina-maiz": {
+"nombre": "Harina de maíz",
+"productos": [9588],
+"kcal": 360,
+"prot": 7,
+"grasa": 2,
+"hc": 77
+},
+"garbanzo-seco": {
+"nombre": "Garbanzo seco",
+"productos": [5214],
+"kcal": 360,
+"prot": 20,
+"grasa": 6,
+"hc": 60
+},
+"yogur-griego": {
+"nombre": "Yogur griego natural",
+"productos": [20512],
+"kcal": 130,
+"prot": 5,
+"grasa": 10,
+"hc": 4
+},
+"aceite-girasol": {
+"nombre": "Aceite de girasol",
+"productos": [4040],
+"dens": 0.92,
+"kcal": 900,
+"prot": 0,
+"grasa": 100,
+"hc": 0
+},
+"haba-congelada": {
+"nombre": "Habas congeladas",
+"productos": [61233],
+"kcal": 70,
+"prot": 6,
+"grasa": 0.5,
+"hc": 9
+},
+"queso-emmental": {
+"nombre": "Queso emmental rallado",
+"productos": [22216],
+"kcal": 380,
+"prot": 27,
+"grasa": 30,
+"hc": 0.5
+},
+"vinagre-vino-blanco": {
+"nombre": "Vinagre de vino blanco",
+"productos": [4940],
+"kcal": 19,
+"prot": 0,
+"grasa": 0,
+"hc": 0.6
+},
+"pulpo": {
+"nombre": "Pulpo crudo congelado",
+"productos": [24208],
+"kcal": 70,
+"prot": 14.9,
+"grasa": 1,
+"hc": 1
+},
+"pimienta-blanca": {
+"nombre": "Pimienta blanca",
+"despensa": true,
+"productos": [34170],
+"kcal": 296,
+"prot": 10,
+"grasa": 2,
+"hc": 69
+},
+"sal-gruesa": {
+"nombre": "Sal gruesa",
+"despensa": true,
+"productos": [19733],
+"kcal": 0,
+"prot": 0,
+"grasa": 0,
+"hc": 0
+},
+"guindilla": {
+"nombre": "Guindilla (cayena) seca",
+"despensa": true,
+"productos": [21552],
+"kcal": 318,
+"prot": 12,
+"grasa": 17,
+"hc": 57
+},
+"pimenton-picante": {
+"nombre": "Pimentón picante",
+"despensa": true,
+"productos": [34183],
+"kcal": 282,
+"prot": 14,
+"grasa": 13,
+"hc": 54
+},
+"pan-chapata": {
+"nombre": "Pan chapata (panecillos)",
+"productos": [6459],
+"kcal": 270,
+"prot": 9,
+"grasa": 3,
+"hc": 52
+},
+"aceituna-negra": {
+"nombre": "Aceitunas negras en rodajas",
+"productos": [8309],
+"kcal": 115,
+"prot": 0.8,
+"grasa": 11,
+"hc": 3
+},
+"tomillo": {
+"nombre": "Tomillo",
+"despensa": true,
+"productos": [5547],
+"kcal": 276,
+"prot": 9,
+"grasa": 7,
+"hc": 64
+},
+"pepinillo": {
+"nombre": "Pepinillos en vinagre",
+"productos": [11565],
+"kcal": 11,
+"prot": 0.5,
+"grasa": 0.2,
+"hc": 2
+},
+"tallarines": {
+"nombre": "Tallarines (secos)",
+"productos": [6246],
+"kcal": 360,
+"prot": 12,
+"grasa": 1.5,
+"hc": 72
+},
+"solomillo-cerdo": {
+"nombre": "Solomillo de cerdo",
+"productos": [4570],
+"kcal": 143,
+"prot": 21,
+"grasa": 6,
+"hc": 0
+},
+"cerdo-aguja": {
+"nombre": "Chuletas de aguja de cerdo",
+"productos": [4900],
+"kcal": 190,
+"prot": 14,
+"grasa": 14,
+"hc": 0
+},
+"salsa-soja": {
+"nombre": "Salsa de soja",
+"productos": [17360],
+"dens": 1.15,
+"kcal": 60,
+"prot": 8,
+"grasa": 0,
+"hc": 6
+},
+"cordero": {
+"nombre": "Paletilla de cordero",
+"productos": [4022],
+"kcal": 230,
+"prot": 17,
+"grasa": 18,
+"hc": 0
+},
+"vino-blanco": {
+"nombre": "Vino blanco seco",
+"productos": [37138],
+"dens": 1,
+"kcal": 82,
+"prot": 0,
+"grasa": 0,
+"hc": 2.6
+},
+"corn-flakes": {
+"nombre": "Copos de maíz sin azúcar",
+"productos": [22966],
+"kcal": 370,
+"prot": 7,
+"grasa": 1,
+"hc": 84
+},
+"alcaparras": {
+"nombre": "Alcaparras",
+"productos": [33190],
+"kcal": 23,
+"prot": 2.4,
+"grasa": 0.9,
+"hc": 2
+},
+"crema-cacahuete": {
+"nombre": "Crema de cacahuete",
+"productos": [16883],
+"kcal": 600,
+"prot": 25,
+"grasa": 50,
+"hc": 12
+},
+"lima": {
+"nombre": "Lima",
+"productos": [3897],
+"kcal": 30,
+"prot": 0.7,
+"grasa": 0.2,
+"hc": 10
+},
+"gamba-arrocera": {
+"nombre": "Gamba arrocera congelada",
+"productos": [62750],
+"kcal": 70,
+"prot": 15,
+"grasa": 1,
+"hc": 0
+},
+"bacon": {
+"nombre": "Bacón en cintas",
+"productos": [16252],
+"kcal": 380,
+"prot": 14,
+"grasa": 36,
+"hc": 0
+},
+"bacalao": {
+"nombre": "Lomo de bacalao",
+"productos": [62050],
+"kcal": 82,
+"prot": 18,
+"grasa": 0.7,
+"hc": 0
+},
+"nora": {
+"nombre": "Ñora seca",
+"despensa": true,
+"productos": [34113],
+"kcal": 300,
+"prot": 12,
+"grasa": 6,
+"hc": 55
+},
+"vino-tinto": {
+"nombre": "Vino tinto",
+"productos": [23676],
+"dens": 1,
+"kcal": 85,
+"prot": 0,
+"grasa": 0,
+"hc": 2.6
+},
+"jengibre": {
+"nombre": "Jengibre molido",
+"despensa": true,
+"productos": [34149],
+"kcal": 335,
+"prot": 9,
+"grasa": 4,
+"hc": 72
+},
+"levadura-fresca": {
+"nombre": "Levadura fresca",
+"productos": [87811],
+"kcal": 105,
+"prot": 8,
+"grasa": 1.5,
+"hc": 12
+},
+"anchoa": {
+"nombre": "Anchoas en aceite",
+"productos": [18408],
+"kcal": 200,
+"prot": 25,
+"grasa": 10,
+"hc": 0
+},
+"pasta-penne": {
+"nombre": "Pasta penne (seca)",
+"productos": [8138],
+"kcal": 360,
+"prot": 12,
+"grasa": 1.5,
+"hc": 72
+},
+"mango": {
+"nombre": "Mango",
+"productos": [3050],
+"kcal": 60,
+"prot": 0.8,
+"grasa": 0.4,
+"hc": 15
+},
+"chocolate-negro": {
+"nombre": "Chocolate negro 72%",
+"productos": [23773],
+"kcal": 550,
+"prot": 7,
+"grasa": 40,
+"hc": 40
+},
+"chocolate-blanco": {
+"nombre": "Chocolate blanco",
+"productos": [12543],
+"kcal": 560,
+"prot": 7,
+"grasa": 35,
+"hc": 56
+},
+"mascarpone": {
+"nombre": "Mascarpone",
+"productos": [51072],
+"kcal": 400,
+"prot": 4,
+"grasa": 42,
+"hc": 3
+},
+"almendra": {
+"nombre": "Almendra natural",
+"productos": [34865],
+"kcal": 600,
+"prot": 21,
+"grasa": 52,
+"hc": 6
+},
+"melon": {
+"nombre": "Melón",
+"productos": [3515],
+"kcal": 35,
+"prot": 0.8,
+"grasa": 0.2,
+"hc": 8
+},
+"pina": {
+"nombre": "Piña natural",
+"productos": [3024],
+"kcal": 50,
+"prot": 0.5,
+"grasa": 0.1,
+"hc": 13
+},
+"zumo-naranja": {
+"nombre": "Zumo de naranja",
+"productos": [3363],
+"dens": 1.04,
+"kcal": 45,
+"prot": 0.7,
+"grasa": 0.2,
+"hc": 10
+},
+"frambuesa": {
+"nombre": "Frambuesas",
+"productos": [5500],
+"kcal": 52,
+"prot": 1.2,
+"grasa": 0.7,
+"hc": 12
+},
+"frutos-rojos": {
+"nombre": "Frutos rojos congelados",
+"productos": [61089],
+"kcal": 45,
+"prot": 1,
+"grasa": 0.5,
+"hc": 9
+},
+"helado-vainilla": {
+"nombre": "Helado de vainilla",
+"productos": [8966],
+"dens": 0.55,
+"kcal": 200,
+"prot": 3.5,
+"grasa": 10,
+"hc": 24
+},
+"claras": {
+"nombre": "Claras de huevo líquidas",
+"productos": [31309],
+"dens": 1.03,
+"kcal": 47,
+"prot": 10,
+"grasa": 0,
+"hc": 0.7
+},
+"azucar-glas": {
+"nombre": "Azúcar glas",
+"productos": [35649],
+"kcal": 400,
+"prot": 0,
+"grasa": 0,
+"hc": 100
+},
+"azucar-vainillado": {
+"nombre": "Azúcar vainillado",
+"despensa": true,
+"productos": [32525],
+"kcal": 400,
+"prot": 0,
+"grasa": 0,
+"hc": 100
+},
+"aroma-vainilla": {
+"nombre": "Aroma de vainilla",
+"despensa": true,
+"productos": [32524],
+"dens": 1,
+"kcal": 290,
+"prot": 0,
+"grasa": 0,
+"hc": 12.7
+},
+"anis": {
+"nombre": "Anís en grano",
+"despensa": true,
+"productos": [34123],
+"kcal": 337,
+"prot": 18,
+"grasa": 16,
+"hc": 50
+},
+"naranja": {
+"nombre": "Naranja",
+"productos": [3235],
+"kcal": 47,
+"prot": 0.9,
+"grasa": 0.1,
+"hc": 12
+},
+"impulsor": {
+"nombre": "Impulsor (levadura química)",
+"productos": [80293],
+"kcal": 50,
+"prot": 0,
+"grasa": 0,
+"hc": 12
+},
+"harina-espelta": {
+"nombre": "Harina de espelta integral",
+"productos": [29174],
+"kcal": 338,
+"prot": 15,
+"grasa": 2.5,
+"hc": 64
+},
+"pasas": {
+"nombre": "Pasas sultanas",
+"productos": [23010],
+"kcal": 300,
+"prot": 3,
+"grasa": 0.5,
+"hc": 75
+},
+"pipas-calabaza": {
+"nombre": "Pipas de calabaza",
+"productos": [18259],
+"kcal": 560,
+"prot": 30,
+"grasa": 46,
+"hc": 5
+},
+"semola": {
+"nombre": "Sémola de trigo",
+"productos": [13045],
+"kcal": 360,
+"prot": 12.5,
+"grasa": 1,
+"hc": 73
+},
+"eneldo": {
+"nombre": "Eneldo",
+"productos": [52739],
+"kcal": 253,
+"prot": 25,
+"grasa": 4,
+"hc": 55
+},
+"salmon-ahumado": {
+"nombre": "Salmón ahumado",
+"productos": [53444],
+"kcal": 180,
+"prot": 22,
+"grasa": 10,
+"hc": 0.5
+},
+"tahin": {
+"nombre": "Tahín (pasta de sésamo)",
+"productos": [17441],
+"kcal": 595,
+"prot": 17,
+"grasa": 54,
+"hc": 12
+}
+}

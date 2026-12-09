@@ -1,0 +1,44 @@
+{
+ "nombre": "Verduras asadas al horno",
+ "categoria": "verduras",
+ "emoji": "🍆",
+ "minutos": 50,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "calabacin",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "berenjena",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pimiento-rojo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "cebolla",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 25,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Precalienta el horno a 200 °C.",
+  "Corta todas las verduras en trozos grandes y mézclalas con el aceite y la sal.",
+  "Hornea 35-40 minutos removiendo una vez."
+ ]
+}

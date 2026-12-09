@@ -1,0 +1,29 @@
+{
+ "nombre": "Bol de yogur con avena y plátano",
+ "categoria": "desayunos",
+ "emoji": "🥣",
+ "minutos": 5,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "yogur-natural",
+   "q": 250,
+   "u": "g"
+  },
+  {
+   "i": "avena",
+   "q": 40,
+   "u": "g"
+  },
+  {
+   "i": "platano",
+   "q": 2,
+   "u": "ud"
+  }
+ ],
+ "pasos": [
+  "Reparte el yogur en dos boles.",
+  "Añade la avena por encima.",
+  "Corta el plátano en rodajas y colócalo sobre el yogur."
+ ]
+}

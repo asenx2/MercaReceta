@@ -1,0 +1,10 @@
+# Historial de cambios
+
+## 2026-12-09
+- Carrito: botón "Ver foto" del producto, "Ya lo tengo" / "Ya en casa" reversible; las 7 especias/aceite de despensa tienen producto de Mercadona.
+- Pestaña "Monsieur" con categorías propias `mc-*` (recetas para el robot, texto reescrito).
+- 108 recetas del robot importadas de todas las secciones del libro (sopas, entrantes, platos, bebidas, postres, pasteles y panes, básicas, salsas). Total 228 recetas, 213 productos.
+- Ingredientes nuevos y hierbas frescas; maicena corregida (producto 9588); cebolla del minestrone corregida a 400 g.
+- Nata para cocinar pasa a la nata fresca (10117, ~30 % grasa).
+- Revisión: kcal frente al libro, cantidades y disponibilidad de todos los productos en Mercadona (almacén 4568).
+- Service worker `mr-19`. El libro de origen (`data/monsieur-cuisine/`) queda fuera del repositorio (derechos de autor, 147 MB).

@@ -1,0 +1,50 @@
+{
+ "nombre": "Quinoa salteada con verduras y huevo",
+ "categoria": "verduras",
+ "emoji": "🥗",
+ "minutos": 25,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "quinoa",
+   "q": 120,
+   "u": "g"
+  },
+  {
+   "i": "calabacin",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "pimiento-rojo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "zanahoria",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "huevo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Lava la quinoa y cuécela 12 minutos en el doble de agua con sal. Escúrrela.",
+  "Corta las verduras en dados y saltéalas en el aceite 8 minutos.",
+  "Mezcla con la quinoa.",
+  "Sirve con un huevo frito o cocido encima."
+ ]
+}

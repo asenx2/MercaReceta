@@ -1,0 +1,49 @@
+{
+ "nombre": "Hamburguesas de pollo con ensalada",
+ "categoria": "carnes",
+ "emoji": "🍔",
+ "minutos": 25,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "carne-picada-pollo",
+   "q": 300,
+   "u": "g"
+  },
+  {
+   "i": "pan-rallado",
+   "q": 20,
+   "u": "g"
+  },
+  {
+   "i": "ajo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "lechuga-iceberg",
+   "q": 0.5,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Mezcla la carne con el pan rallado, el ajo muy picado y la sal.",
+  "Forma dos hamburguesas y cocínalas en la plancha 5 minutos por lado.",
+  "Sirve con la lechuga y el tomate aliñados con aceite."
+ ]
+}

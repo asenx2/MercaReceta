@@ -1,0 +1,50 @@
+{
+ "nombre": "Arroz tres delicias",
+ "categoria": "pasta-arroz",
+ "emoji": "🍚",
+ "minutos": 25,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "arroz-largo",
+   "q": 140,
+   "u": "g"
+  },
+  {
+   "i": "guisante",
+   "q": 150,
+   "u": "g"
+  },
+  {
+   "i": "jamon-cocido",
+   "q": 80,
+   "u": "g"
+  },
+  {
+   "i": "huevo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "zanahoria",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece el arroz, escúrrelo y déjalo enfriar un poco.",
+  "Haz una tortilla fina con los huevos y córtala en tiras.",
+  "Saltea la zanahoria en dados pequeños 4 minutos, añade los guisantes y el jamón.",
+  "Incorpora el arroz y la tortilla, calienta y sala."
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "nombre": "Wrap de pollo con hummus y verduras",
+ "categoria": "carnes",
+ "emoji": "🌯",
+ "minutos": 20,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "tortilla-trigo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "pechuga-pollo",
+   "q": 200,
+   "u": "g"
+  },
+  {
+   "i": "lechuga-iceberg",
+   "q": 0.25,
+   "u": "ud"
+  },
+  {
+   "i": "tomate-ensalada",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "hummus",
+   "q": 80,
+   "u": "g"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 10,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 2,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Corta el pollo en tiras, sálalo y dóralo en el aceite 6 minutos.",
+  "Calienta las tortillas 20 segundos por lado en una sartén seca.",
+  "Unta cada tortilla con hummus y añade lechuga, tomate en rodajas y el pollo.",
+  "Enrolla bien apretado y corta por la mitad."
+ ]
+}

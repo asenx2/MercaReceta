@@ -1,0 +1,50 @@
+{
+ "nombre": "Arroz integral con pavo y verduras",
+ "categoria": "pasta-arroz",
+ "emoji": "🍚",
+ "minutos": 40,
+ "raciones": 2,
+ "ingredientes": [
+  {
+   "i": "arroz-integral",
+   "q": 140,
+   "u": "g"
+  },
+  {
+   "i": "pavo-filete",
+   "q": 250,
+   "u": "g"
+  },
+  {
+   "i": "pimiento-rojo",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "calabacin",
+   "q": 1,
+   "u": "ud"
+  },
+  {
+   "i": "ajo",
+   "q": 2,
+   "u": "ud"
+  },
+  {
+   "i": "aceite-oliva",
+   "q": 20,
+   "u": "ml"
+  },
+  {
+   "i": "sal",
+   "q": 3,
+   "u": "g"
+  }
+ ],
+ "pasos": [
+  "Cuece el arroz integral en agua con sal unos 25 minutos y escúrrelo.",
+  "Corta el pavo en tacos y dóralo en el aceite con el ajo.",
+  "Añade el pimiento y el calabacín en dados y saltea 8 minutos.",
+  "Mezcla con el arroz y sirve."
+ ]
+}
