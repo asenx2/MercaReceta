@@ -62,7 +62,7 @@ function vistaReceta(id) {
     <p class="peq">Probablemente ya tienes:</p>
     <ul class="ing">${r.ingredientes.filter(i => ingredientes[i.i].despensa).map(fila).join('')}</ul>
     <h2>Preparación</h2><ol>${r.pasos.map(p => `<li>${esc(p)}</li>`).join('')}</ol>
-    <button class="fijo ${est.sel[id] ? 'sec' : ''}" data-acc="alternar" data-id="${esc(id)}">${est.sel[id] ? 'Quitar del carrito' : 'Añadir al carrito'}</button>`;
+    <button class="fijo ${est.sel[id] ? 'sec' : ''}" data-acc="alternar" data-id="${esc(id)}" aria-label="${est.sel[id] ? 'Quitar del carrito' : 'Añadir al carrito'}">${est.sel[id] ? '✓' : '+'}</button>`;
 }
 
 function textoLista(c) {

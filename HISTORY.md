@@ -15,3 +15,4 @@
 - El workflow también publica `web/` en Netlify (CLI con secretos `NETLIFY_AUTH_TOKEN` y `NETLIFY_SITE_ID`), cada lunes, a mano y en cada push a `main`.
 - `actualizar-precios.bat` (doble clic en Windows, usa el Node de WSL): catálogo -> construir -> test -> commit y push de `web/data/datos.json`. El workflow `publicar.yml` solo despliega `web/` en Netlify en cada push: Mercadona devuelve 403 a las IPs de GitHub (también con Node 22), así que no se descarga el catálogo allí.
 - Botonera movida arriba (la etiqueta "Powered by Netlify" tapaba la inferior); el botón fijo de las fichas sube a 64 px. Service worker `mr-24`.
+- Ficha de receta: el botón "Añadir al carrito" pasa a círculo con + (✓ si ya está) abajo a la izquierda. Service worker `mr-25`.
