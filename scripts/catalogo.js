@@ -1,7 +1,7 @@
 // Uso:
 //   node scripts/catalogo.js                 -> descarga el catálogo de Mercadona a la caché local
 //   node scripts/catalogo.js buscar <texto>  -> busca productos en la caché (para rellenar ingredientes.json)
-// Almacén (precios/catálogo por código postal): MERCADONA_WH. Por defecto 4568 = CP 45003 (Toledo).
+// Almacén (precios/catálogo por código postal): MERCADONA_WH. Por defecto 4568.
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';

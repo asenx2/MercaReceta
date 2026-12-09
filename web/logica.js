@@ -5,7 +5,7 @@ export const CATEGORIAS = {
   desayunos: 'Desayunos', carnes: 'Carnes', pescado: 'Pescado', legumbres: 'Legumbres',
   'pasta-arroz': 'Pasta y arroz', huevos: 'Huevos', verduras: 'Verduras', cremas: 'Cremas y sopas',
 };
-// Categorías del libro del robot Monsieur Cuisine (las recetas con una de estas categorías solo salen en su pestaña).
+// Categorías del libro del robot de cocina (las recetas con una de estas categorías solo salen en su pestaña).
 export const CATEGORIAS_MC = {
   'mc-basicas': 'Recetas básicas', 'mc-salsas': 'Salsas y cremas para untar', 'mc-sopas': 'Sopas, cremas y ensaladas',
   'mc-entrantes': 'Entrantes y guarniciones', 'mc-principales': 'Carne, pescado y hortalizas', 'mc-bebidas': 'Bebidas',
