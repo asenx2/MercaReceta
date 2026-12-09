@@ -13,3 +13,4 @@
 - Categorías de la lista comprimidas por defecto (abiertas al buscar); quitado el botón "Inicio" suelto de la ficha la pestaña sigue llamándose "Recetas". Service worker `mr-23`.
 - Workflow semanal `.github/workflows/precios.yml` (catálogo -> construir -> test -> commit de `web/data/datos.json`).
 - El workflow también publica `web/` en Netlify (CLI con secretos `NETLIFY_AUTH_TOKEN` y `NETLIFY_SITE_ID`), cada lunes, a mano y en cada push a `main`.
+- `actualizar-precios.bat` (doble clic en Windows, usa el Node de WSL): catálogo -> construir -> test -> commit y push de `web/data/datos.json`. El workflow `precios.yml` vuelve a descargar el catálogo, ahora con Node 22 (con Node 24 Mercadona daba 403).

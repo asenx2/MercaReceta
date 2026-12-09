@@ -12,6 +12,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22 # con Node 24 Mercadona devolvía 403
       - run: node scripts/catalogo.js
       - run: node scripts/construir.js # falla si falta algún producto
       - run: node scripts/test.js
