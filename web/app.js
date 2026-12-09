@@ -32,7 +32,7 @@ function listaHtml() {
   const q = norm(busqueda.trim());
   const secciones = Object.entries(cats).map(([c, nombre]) => {
     const rs = Object.entries(recetas).filter(([, r]) => r.categoria === c && (!q || norm(r.nombre).includes(q)));
-    return rs.length ? `<details open><summary>${esc(nombre)} <small>(${rs.length})</small></summary>${rs.map(tarjeta).join('')}</details>` : '';
+    return rs.length ? `<details${q ? " open" : ""}><summary>${esc(nombre)} <small>(${rs.length})</small></summary>${rs.map(tarjeta).join('')}</details>` : '';
   }).join('');
   const menu = q || cats !== CATEGORIAS ? '' : `<details open><summary>Menú de la semana</summary>
     ${menuSemana(recetas).map(id => tarjeta([id, recetas[id]])).join('')}
@@ -50,7 +50,7 @@ function vistaReceta(id) {
   const n = raciones(id), f = n / r.raciones, nu = r.nutricion;
   const fila = i => `<li><span>${esc(ingredientes[i.i].nombre)}</span><span>${cant(i, f)}</span></li>`;
   return `
-    <a href="#/${CATEGORIAS_MC[r.categoria] ? 'robot' : ''}" class="peq">Volver</a><br><a href="#/" class="btn">Inicio</a>
+    <a href="#/${CATEGORIAS_MC[r.categoria] ? 'robot' : ''}" class="peq">Volver</a>
     <h2>${esc(r.emoji ?? '')} ${esc(r.nombre)}</h2>
     <p class="peq">⏱ ${r.minutos} min de preparación${r.horno ? ' · 🔥 Requiere horno' : ''}</p>
     <div class="macros"><b>${nu.kcal} kcal</b> por ración<br>${nu.prot} g proteínas · ${nu.grasa} g grasas · ${nu.hc} g hidratos

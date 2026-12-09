@@ -10,3 +10,4 @@
 - Service worker `mr-19`. El libro de origen (`data/monsieur-cuisine/`) queda fuera del repositorio (derechos de autor, 147 MB).
 - Ficha de receta: el enlace "← Recetas" pasa a "Volver" y se añade un botón "Inicio" debajo. Service worker `mr-20`.
 - Pestaña "Monsieur" renombrada a "Robot"; quitados del código el código postal y la marca. Service worker `mr-21`.
+- Categorías de la lista comprimidas por defecto (abiertas al buscar); quitado el botón "Inicio" suelto de la ficha y la pestaña "Recetas" pasa a "Inicio". Service worker `mr-22`.

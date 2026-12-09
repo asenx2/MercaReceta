@@ -1,5 +1,5 @@
 // Service worker mínimo: la app funciona sin conexión. Sube VERSION al cambiar los archivos.
-const VERSION = 'mr-21';
+const VERSION = 'mr-22';
 const BASICOS = ['./', 'index.html', 'app.js', 'logica.js', 'estilo.css', 'manifest.json', 'icono.svg', 'data/datos.json'];
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSION).then(c => c.addAll(BASICOS)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys()
