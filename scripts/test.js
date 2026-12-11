@@ -1,7 +1,7 @@
 // node scripts/test.js  (usa datos reales de web/data/datos.json)
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { CATEGORIAS, CATEGORIAS_MC, carrito, elegir, menuSemana } from '../web/logica.js';
+import { CATEGORIAS, CATEGORIAS_MC, carrito, elegir } from '../web/logica.js';
 
 const { recetas, ingredientes, productos } = JSON.parse(await readFile(new URL('../web/data/datos.json', import.meta.url)));
 
@@ -39,20 +39,6 @@ assert(sin.compra.some(x => x.i === 'aceite-oliva' && x.coste > 0));
 assert(!Object.keys(CATEGORIAS_MC).some(c => c in CATEGORIAS));
 // Guarnición = menos de 250 kcal por ración (los desayunos no cuentan).
 for (const [id, r] of Object.entries(recetas)) assert.equal(r.guarnicion, r.categoria !== 'desayunos' && r.nutricion.kcal < 250, id);
-
-// Menú semanal: 7 platos distintos con el cupo por categoría, sin guarniciones, estable en la semana y distinto en otra.
-const lunes = new Date('2026-12-07T10:00:00Z'), domingo = new Date('2026-12-13T22:00:00Z'), siguiente = new Date('2026-12-14T10:00:00Z');
-const m = menuSemana(recetas, lunes);
-assert.equal(new Set(m).size, 7);
-assert(m.every(id => !recetas[id].guarnicion));
-const porCat = m.reduce((c, id) => (c[recetas[id].categoria] = (c[recetas[id].categoria] ?? 0) + 1, c), {});
-const huevosOVerdura = (porCat.huevos ?? 0) + (porCat.verduras ?? 0);
-assert.deepEqual({ ...porCat, huevos: 0, verduras: 0 }, { carnes: 2, pescado: 2, legumbres: 1, 'pasta-arroz': 1, huevos: 0, verduras: 0 });
-assert.equal(huevosOVerdura, 1);
-// Durante 52 semanas siempre sale el cupo completo.
-for (let w = 0; w < 52; w++) assert.equal(menuSemana(recetas, new Date(lunes.getTime() + w * 7 * 864e5)).length, 7);
-assert.deepEqual(menuSemana(recetas, domingo), m);
-assert.notDeepEqual(menuSemana(recetas, siguiente), m);
 
 // Horno: se deduce de los pasos.
 assert.equal(recetas['pollo-al-horno-con-patatas'].horno, true);

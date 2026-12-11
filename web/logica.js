@@ -13,22 +13,6 @@ export const CATEGORIAS_MC = {
 };
 // shortcut: ml y g se tratan con densidad 1 salvo `dens` explícita en el ingrediente; afinar si aparecen líquidos raros.
 
-// Menú semanal equilibrado: un cupo de platos por categoría (sin desayunos, cremas ni guarniciones),
-// fijo durante la semana (lunes-domingo, UTC) y distinto cada semana.
-const CUPO_MENU = [[['carnes'], 2], [['pescado'], 2], [['legumbres'], 1], [['pasta-arroz'], 1], [['huevos', 'verduras'], 1]];
-export function menuSemana(recetas, fecha = new Date()) {
-  let s = Math.floor((fecha.getTime() / 864e5 + 3) / 7); // semana desde 1970; el 1-1-1970 fue jueves
-  const rnd = () => { // mulberry32
-    s = (s + 0x6D2B79F5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-  return CUPO_MENU.flatMap(([cats, n]) => {
-    const ids = Object.keys(recetas).filter(id => cats.includes(recetas[id].categoria) && !recetas[id].guarnicion).sort();
-    for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; }
-    return ids.slice(0, n);
-  });
-}
-
 // Gramos de un ingrediente: `u` es g, ml o ud.
 export const gramos = (ing, q, u) => u === 'g' ? q : u === 'ml' ? q * (ing.dens ?? 1) : q * ing.g_ud;
 

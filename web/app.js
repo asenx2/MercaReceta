@@ -1,4 +1,4 @@
-import { CATEGORIAS, CATEGORIAS_MC, carrito, menuSemana } from './logica.js';
+import { CATEGORIAS, CATEGORIAS_MC, carrito } from './logica.js';
 
 const datos = await (await fetch('data/datos.json')).json();
 const { recetas, ingredientes, productos } = datos;
@@ -34,10 +34,7 @@ function listaHtml() {
     const rs = Object.entries(recetas).filter(([, r]) => r.categoria === c && (!q || norm(r.nombre).includes(q)));
     return rs.length ? `<details${q ? " open" : ""}><summary>${esc(nombre)} <small>(${rs.length})</small></summary>${rs.map(tarjeta).join('')}</details>` : '';
   }).join('');
-  const menu = q || cats !== CATEGORIAS ? '' : `<details open><summary>Menú de la semana</summary>
-    ${menuSemana(recetas).map(id => tarjeta([id, recetas[id]])).join('')}
-    <button class="sec" data-acc="menu">Añadir el menú al carrito</button></details>`;
-  return menu + (secciones || `<p class="vacio">${q || cats === CATEGORIAS ? 'Sin resultados.' : 'Aún no hay recetas del robot.'}</p>`);
+  return (secciones || `<p class="vacio">${q || cats === CATEGORIAS ? 'Sin resultados.' : 'Aún no hay recetas del robot.'}</p>`);
 }
 
 function vistaLista() {
@@ -112,7 +109,6 @@ app.addEventListener('click', async e => {
   else if (acc === 'foto') { e.preventDefault(); if (fotos[id]) delete fotos[id]; else fotos[id] = true; pintar(); return; }
   else if (acc === 'casa') est.casa[id] = true;
   else if (acc === 'compra') est.casa[id] = false;
-  else if (acc === 'menu') menuSemana(recetas).forEach(id => { est.sel[id] = true; });
   else if (acc === 'vaciar') { if (!confirm('¿Vaciar el carrito?')) return; est.sel = {}; est.hecho = {}; }
   else if (acc === 'copiar') {
     const t = textoLista(carrito(seleccion(), recetas, ingredientes, productos, est.casa));
